@@ -1,13 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="feed-style.xsl?v=1795910116350"?>
+<?xml-stylesheet type="text/xsl" href="feed-style.xsl?v=1795932612813"?>
 <rss version="2.0">
   <channel>
     <title>Roster Watch - all player news</title>
     <link>https://benedwards410.github.io/roster-watch-2/public</link>
     <description>Every item matching a rostered player, deduped across sources.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 23:55:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:10:12 GMT</lastBuildDate>
     <ttl>10</ttl>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://benedwards410.github.io/roster-watch-2/public/all.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Patriots star WR Brown placed on IR in latest setback [A.J. Brown]</title>
+      <link>https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback</link>
+      <guid isPermaLink="false">f405bd3e36a66884</guid>
+      <pubDate>Sat, 28 Nov 2026 23:45:28 GMT</pubDate>
+      <source>ESPN NFL</source>
+      <description>The New England Patriots placed WR A.J. Brown on injured reserve Saturday, meaning he will miss at least the next four games.</description>
+    </item>
+    <item>
+      <title>What Alijah Vera-Tucker activation, placing A.J. Brown on IR means for the Patriots [A.J. Brown]</title>
+      <link>https://sports.yahoo.com/nfl/articles/alijah-vera-tucker-activation-placing-010114382.html</link>
+      <guid isPermaLink="false">8172380090487a69</guid>
+      <pubDate>Sun, 29 Nov 2026 01:01:14 GMT</pubDate>
+      <source>Yahoo Sports NFL</source>
+      <description>Analyzing the Patriots’ roster moves ahead of their Week 12 game against the Chargers.</description>
+    </item>
     <item>
       <title>Patriots place A.J. Brown on injured reserve [A.J. Brown]</title>
       <link>https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-place-a-j-brown-on-injured-reserve</link>
@@ -9591,22 +9607,6 @@
       <pubDate>Tue, 24 Nov 2026 12:42:05 GMT</pubDate>
       <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
       <description>It wouldn&apos;t shock me if ... for NFL Week 12: Colston Loveland feasts on Thanksgiving, Browns RB shines &amp;nbsp;&amp;nbsp; CBS Sports</description>
-    </item>
-    <item>
-      <title>Eli Raridon or Keleki Latu: Who Should I Start in Week 12? Fantasy Football - RotoBaller [Eli Raridon]</title>
-      <link>https://news.google.com/rss/articles/CBMirwFBVV95cUxOVjNILXFONTIxOHFNYmRjRE56dklPbTRrNnhpbXYxMVVMVXVGelZpeUFPeVJaNEVCdnF6aXJQMnhzNnI1cGxEVUVYaUxNS3dhdnRuQ3FXblZPMzZwcWN5S08zamgtTUZNLUx5WVJtSWR1VDFhdjh0YWxId2JZVFFMREUwRjFYQVJLbG9IR2hLREJRMXhaT3RMeXEyMU55SXVTbEdNTVVlTExoTXNLZDV3?oc=5</link>
-      <guid isPermaLink="false">242a2671abc2cb5d</guid>
-      <pubDate>Tue, 24 Nov 2026 14:44:41 GMT</pubDate>
-      <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
-      <description>Eli Raridon or Keleki Latu: Who Should I Start in Week 12? Fantasy Football &amp;nbsp;&amp;nbsp; RotoBaller</description>
-    </item>
-    <item>
-      <title>Kenyon Sadiq - ESPN [Kenyon Sadiq]</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxdy03UzJVeFBoVFpBUlZTSGNFektuZzJpdXB2X2lwbnY1WWtsYTVKRlpZVmZDZ3Vpd25SYUY3ampsOUxoU0lGVjV2ZkowSDc0WElLUkJHMGtSZG1pbExDZFE0bm9uendm?oc=5</link>
-      <guid isPermaLink="false">6a952113042b3368</guid>
-      <pubDate>Fri, 24 Apr 2026 01:45:12 GMT</pubDate>
-      <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
-      <description>Kenyon Sadiq &amp;nbsp;&amp;nbsp; ESPN</description>
     </item>
   </channel>
 </rss>
