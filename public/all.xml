@@ -1,13 +1,541 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="feed-style.xsl?v=1797523067175"?>
+<?xml-stylesheet type="text/xsl" href="feed-style.xsl?v=1797539228524"?>
 <rss version="2.0">
   <channel>
     <title>Roster Watch - all player news</title>
     <link>https://benedwards410.github.io/roster-watch-2/public</link>
     <description>Every item matching a rostered player, deduped across sources.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 15:57:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:27:08 GMT</lastBuildDate>
     <ttl>10</ttl>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://benedwards410.github.io/roster-watch-2/public/all.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A.J. Brown&apos;s season ends with 11 catches, and the highest drop rate in the NFL [A.J. Brown]</title>
+      <link>https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/a-j-browns-season-ends-with-11-catches-and-the-highest-drop-rate-in-the-nfl</link>
+      <guid isPermaLink="false">c0fc2485d41d9df8</guid>
+      <pubDate>Thu, 17 Dec 2026 16:50:16 GMT</pubDate>
+      <source>ProFootballTalk</source>
+      <description>The Patriots traded for wide receiver A.J.</description>
+    </item>
+    <item>
+      <title>Commanders vs. Falcons Thursday injury report: Brandon Aiyuk not seen during open practice [Antonio Williams]</title>
+      <link>https://sports.yahoo.com/nfl/articles/commanders-vs-falcons-thursday-injury-191409100.html</link>
+      <guid isPermaLink="false">e9c5bdfde62c0a37</guid>
+      <pubDate>Thu, 17 Dec 2026 19:14:09 GMT</pubDate>
+      <source>Yahoo Sports NFL</source>
+      <description>Brandon Aiyuk was not seen during the open portion of Thursday’s practice; Antonio Williams has scheduled off day</description>
+    </item>
+    <item>
+      <title>Ashton Jeanty’s hands were an issue in Week 14 - Yahoo Sports [Ashton Jeanty]</title>
+      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdlk1U2ZaOGlGMWV0WmI4M0E4WVFCSUZYUUtnT1JkVU9oWkw3VlAwNUhsazVEM3ZDOVRpYnhsV2JqQTZYSHVaVE5BSWVlWmRibXJONjBEZGNMTTBFYjAtby1uajBfVVVMS25TNkZmRldJOU9pVFB2WDVJMEhtNWktclNnQjN2Q1NzVEhn?oc=5</link>
+      <guid isPermaLink="false">c565f2665b45ac2e</guid>
+      <pubDate>Thu, 17 Dec 2026 16:01:00 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>Ashton Jeanty’s hands were an issue in Week 14 &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>More Broncos&apos; history awaits Bo Nix with a strong performance in Week 15 - Predominantly Orange [Bo Nix]</title>
+      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxNazFGM1ZleHpHa0pPWGFfSGlJZFpZMTN3WGdHMUQtOTloeU00RndvMVV6LThhczRCdUdSekQ5VnVGQVlmUjAyREIzUmt6VG9jd1B1UjIwMEZISUpST282RkdELTFKR3dicnZWakpPUW4xdU9pWHAwLTIzLUt3ajZzeEhHOU5YWExHT0tBaElOVWJ5azRmd2RKTEg1N09VUzFMdndFRUR3?oc=5</link>
+      <guid isPermaLink="false">61c8ae82aa16b371</guid>
+      <pubDate>Thu, 17 Dec 2026 19:30:07 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>More Broncos&apos; history awaits Bo Nix with a strong performance in Week 15 &amp;nbsp;&amp;nbsp; Predominantly Orange</description>
+    </item>
+    <item>
+      <title>NFL: Tom Brady gives ‘a lot of credit’ to Broncos quarterback Bo Nix - Broncos Wire [Bo Nix]</title>
+      <link>https://news.google.com/rss/articles/CBMixgFBVV95cUxNYkRCaVRhbHlsYzBEZlRhMVVmU2FEV0RpRXc4ekRpbzVJWFFaSXZnRU1MdlppcEJFZ0c3Ql96TmdNTlBIOHlLTnlrcVhUOUZmNlJjaGlkY01aUms3bFE1dk9zeE9aeGxQUExLNGhlUnNoUjg2WldOVHNrZGJoSDU4YjdzQ3J4REMtb2VuajZxM1BtaU5DdWFkSlpYQ2tsWFZIZlVUS3QtYklQdllQRHFoSENwME1ZLW13dXE0enhsWTVIOTBfdWc?oc=5</link>
+      <guid isPermaLink="false">61a595a99326c47b</guid>
+      <pubDate>Thu, 17 Dec 2026 19:33:00 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>NFL: Tom Brady gives ‘a lot of credit’ to Broncos quarterback Bo Nix &amp;nbsp;&amp;nbsp; Broncos Wire</description>
+    </item>
+    <item>
+      <title>Ashton Jeanty Week 15 Outlook - Broncos at Raiders - FantasyPros [Ashton Jeanty]</title>
+      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1J6SkN1YjNLcXplb2tLOWpjVURyb2FyRVVBc1VQdldEc0VNc3NCMkhfYWNUekR6VkI0X1VpS1ZNbjNUTDI2dkZXc2RnMU9DQ1ZfaDZpWFllWUVaSEpReU5zRHBiYUJfeWxiSUFiNDBzaHRhRG9RQnhsX0p3N2VtT3ZVQTZfMHU0TkIw0gGQAUFVX3lxTE1vYTZweV94WVVDcnJGNEJWa2NNVEtqS19QTlZyc3oteGpibWxoblRSd0JadjZjY1FYOXVManFIb0RVR0ZJN01rZmdJUllmY0RZUU5EWC0tdEt4UWpPWGJEcXJEMVlyVG5DeTRNc0hldmhSVFowdGFyYzEzZnVITUlMR0sySWtHdFJ4bjlQNlVUYQ?oc=5</link>
+      <guid isPermaLink="false">8954e6f4d3298f6a</guid>
+      <pubDate>Thu, 17 Dec 2026 18:35:00 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>Ashton Jeanty Week 15 Outlook - Broncos at Raiders &amp;nbsp;&amp;nbsp; FantasyPros</description>
+    </item>
+    <item>
+      <title>Packers reporters answer burning question: What&apos;s behind Jordan Love&apos;s hesitation to run? - Modesto Bee [Jordan Love]</title>
+      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE05VV9TWHpLS083SDdWSHlocmd4ckU4SzUyY19IcHIyMldRLVRONk9KV29ZeWp1UDhMemhKTDR4M0tvc3hUOGV2WXVFeWZ6Ql92SHR1UkRiZmhtV0Z0eU56NQ?oc=5</link>
+      <guid isPermaLink="false">780e630087a5ffc2</guid>
+      <pubDate>Thu, 17 Dec 2026 19:14:07 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>Packers reporters answer burning question: What&apos;s behind Jordan Love&apos;s hesitation to run? &amp;nbsp;&amp;nbsp; Modesto Bee</description>
+    </item>
+    <item>
+      <title>Broncos&apos; Pat Surtain II Delivers a Two-Word Message to Bo Nix&apos;s Critics - Sports Illustrated [Bo Nix]</title>
+      <link>https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ1gtRE9kTGFIY2tsS19NaDA1a2hsUzRFZjB2Umdjd21nS00zTjBzcVFyN3pPNlJrcmVwckpBUnNsRFhhbDN5M0VmV2dXUWU0cy1LNVhxaFJxVnVwWWJtX1YxUTMwLWFrZXZNc2o4WVFaMUJ6a2tRSWVfbHNQWkxCclVUNGZHbzFlQ01OTlAzT3lFZU9NWWdEMHo1Zi1hU0Z0?oc=5</link>
+      <guid isPermaLink="false">08c6fa015ccbec59</guid>
+      <pubDate>Thu, 17 Dec 2026 19:27:14 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>Broncos&apos; Pat Surtain II Delivers a Two-Word Message to Bo Nix&apos;s Critics &amp;nbsp;&amp;nbsp; Sports Illustrated</description>
+    </item>
+    <item>
+      <title>This Stat for Packers QB Jordan Love Will Make You Laugh (or Run to Kleenex) - Sports Illustrated [Jordan Love]</title>
+      <link>https://news.google.com/rss/articles/CBMirwFBVV95cUxQNlFzbGVKRVZCM0tjZzgwYk9MTExNa25EWUtkQ01YcHJ2LV9JZEM3V28yZjJUdnVJZ2kzX0xqWXBPZHZnakdUZ3E3TWJBV0lYOXQ2a3ZrZDRPOWlEelJFUjE2SjJMNXJOYmN3U0NVYW9OR3JTZnZuWFQtS1hoN2J1azNPOVdzMVYwMGQxN3FxYllZek1kajM2UzdjaVR1V2s3czVUYjFpR2k3ZXV0b1NN?oc=5</link>
+      <guid isPermaLink="false">876db76e23360546</guid>
+      <pubDate>Thu, 17 Dec 2026 16:06:25 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>This Stat for Packers QB Jordan Love Will Make You Laugh (or Run to Kleenex) &amp;nbsp;&amp;nbsp; Sports Illustrated</description>
+    </item>
+    <item>
+      <title>Russell Wilson says Bo Nix has done a great job replacing him with Broncos - Broncos Wire [Bo Nix]</title>
+      <link>https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdXJiazROTXliMmgtMURBQ3pvMG5waFBjWXRsX2k4MWlRdTFjQzFkR3JuS185MVdmMzZZTEtOdTU4MWw2dmZCOG1qVGx0TWVLYU9HcGxUSjVnQUk4RnpMRUg1dmlGR1Vfa1p0R3pGQnNZcXNtY3RyQ2xOZVpzREhwRHIwUzhUOENsYTZiaWxRUzQ0Mk9FZkZOcGdkQ0dPb2lFbkE0bHBaTWdqdURKMEJnblhrVjBUOERsTHZRRV9FZjVSaGtJTVRtcFZXbFR3M0UtblE?oc=5</link>
+      <guid isPermaLink="false">5b9858a698930b88</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>Russell Wilson says Bo Nix has done a great job replacing him with Broncos &amp;nbsp;&amp;nbsp; Broncos Wire</description>
+    </item>
+    <item>
+      <title>Falcons Open Brian Robinson Jr.&apos;s IR Return Window Before Game at His Former Team, Washington - Yahoo Sports [Brian Robinson]</title>
+      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTkxjVE1rTGExV2tQU29ZQTZxcENEQjRMR2tMRlR6eDVNaTJlR2doNnZfdFcwcnVxSkNUTGdhdUZSNEh5bzRYWl9pdjA5M3U5eHZ0cnI3b1ZRZ3lSVjZIaXoyX1JUZ1dsRmlQRjdwZEZhRkZjc3h4Wm9CNkYxeHRMSkVLbm5MdlAzbDU4?oc=5</link>
+      <guid isPermaLink="false">c30347fa509854ba</guid>
+      <pubDate>Thu, 17 Dec 2026 13:15:00 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>Falcons Open Brian Robinson Jr.&apos;s IR Return Window Before Game at His Former Team, Washington &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Bo Nix says the clutch gene is real — but you can grow it - Cleveland.com [Bo Nix]</title>
+      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxNbVNONTQ1UkdOWGhzd3dveUMyZk1QLWxMNWh6TGhRN25kd1BZY1lvNk9WMnJuMjFvVUs3NzRrMloyeTl5T3BlZDhYbXFRUmlBdzZ4WGFCN2syem1lLUZuYmhwVkwtS0lyX3hvV0N6ZE9IM1pXMnc5S09wVUh4RjVRT0Z3OF9kLVloUWFjcURNS0JBTnExNjJ6ZEcyaGh0dVlVZ19IWA?oc=5</link>
+      <guid isPermaLink="false">c87a627cea4ad195</guid>
+      <pubDate>Thu, 17 Dec 2026 17:21:00 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>Bo Nix says the clutch gene is real — but you can grow it &amp;nbsp;&amp;nbsp; Cleveland.com</description>
+    </item>
+    <item>
+      <title>Packers quarterback Jordan Love talks about Malik Willis, facing Dolphins - Green Bay Press-Gazette [Jordan Love]</title>
+      <link>https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZ0ZxenhrbzlveExrWi0yYUF1ZFhYRXFMaWQ4Nnl6OG1mdUlyTDY2UlZqVGw3a1NGN2hPTHg2OFplM1cwdWxwWFg1cmpfX3lxLUtzYmNxcnpDVDRZbGdQcFdSV0swQVVReC1mbW52b1h3emRoTTh5T0F5WVlhVk9obFRsMnBnNTc2c1RIUG9GbXljN21LVDlCMmV6dms3VW9nY05pQWp2dXJLaU5OOXZkckdYYmRPeUxiZlRFUkhfUkJXcHpaeUdtMGJFNGZveFVOMzVKV29jUWhRREtYUnI2dVV2ZHhENk93clFQekJQUzc?oc=5</link>
+      <guid isPermaLink="false">64899129177962c4</guid>
+      <pubDate>Thu, 17 Dec 2026 16:21:08 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>Packers quarterback Jordan Love talks about Malik Willis, facing Dolphins &amp;nbsp;&amp;nbsp; Green Bay Press-Gazette</description>
+    </item>
+    <item>
+      <title>Why Doesn&apos;t Denver Broncos QB Bo Nix Get More Respect from the National Media? - Yahoo Sports [Bo Nix]</title>
+      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRVRCb3Y4aTloUjh5bzNYN21HaXFIOEdlYV9mZ19HakdheThELXdGNXdBa3ZaUHUxbWJEM2hYcEdWRjFLUzJWNU4xdVFFZ215MHo0MFdNLXp4WEsxakwwRW5NUHYxYW5kck1jdUVaWGt6X0c4UGtWdUZDOU40dDBVclVkLWpvVzBKTklr?oc=5</link>
+      <guid isPermaLink="false">8b76d836f96a074c</guid>
+      <pubDate>Thu, 17 Dec 2026 15:56:05 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>Why Doesn&apos;t Denver Broncos QB Bo Nix Get More Respect from the National Media? &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Tom Brady Singles Out Rare Trait in Broncos QB Bo Nix - Heavy.com [Bo Nix]</title>
+      <link>https://news.google.com/rss/articles/CBMigAFBVV95cUxPSXBWWUpjSk1vckFjbzFBa3N6RUJBckk4Qk1GN1ZKdDRJQVhNZVNZYTNqRWtvM2UzZVlGd1hBdFpnQWtsTjRNZmdWUDhJY3I0MllaQTZzNzNSZXVzc285bl80ZkJ4ZGo0eGJ1czNOeDBhbUZaeENEV1V6bE5CWVdybw?oc=5</link>
+      <guid isPermaLink="false">6003945b8b9a1452</guid>
+      <pubDate>Thu, 17 Dec 2026 17:10:01 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>Tom Brady Singles Out Rare Trait in Broncos QB Bo Nix &amp;nbsp;&amp;nbsp; Heavy.com</description>
+    </item>
+    <item>
+      <title>Broncos QB Bo Nix Gets Qualified John Elway Comparison From Adam Schefter for Fourth-Quarter Comebacks - Pro Football Network [Bo Nix]</title>
+      <link>https://news.google.com/rss/articles/CBMifkFVX3lxTE5MRG42OVlMVEVaZWQ2ZmJ6MWdCZHI1by1udHVnOE1YZDgtYjJyZWlMSVNIZVF5M3QteU8waTdxNnRGMXl6aHdLZ0QxbGFvaXRrbk1WamtXSmlxX1NFMkJDSzMyZXkyRVJINU1PS1gzRjRhQ0c1dHJiTC1DeFlUZw?oc=5</link>
+      <guid isPermaLink="false">a52f205dca5cb518</guid>
+      <pubDate>Thu, 17 Dec 2026 16:56:04 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>Broncos QB Bo Nix Gets Qualified John Elway Comparison From Adam Schefter for Fourth-Quarter Comebacks &amp;nbsp;&amp;nbsp; Pro Football Network</description>
+    </item>
+    <item>
+      <title>Raiders fans have petty motivation to stuff Pro Bowl ballot box for Broncos’ Bo Nix - Just Blog Baby [Bo Nix]</title>
+      <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNFhtZm8well4OFdNcWdxZDZYaGVFeXVmdV9VTFBKdXNDVngzb05WSDRTakNSUXY1aEIwbGdXUGFJTHc5VFhFckNySkhXVm5wSFBPVGQtMEdjRy1XUmVvbDJKSWR5cVozZzhQcVRmdVNDbHUxTjdpY1B0ZDM1YndTX0NwTng2OV9zT0FiNXpfa1VqTHBsNWZ5VGdhSU9RQkxoaVp2c0JrWFhlRDA?oc=5</link>
+      <guid isPermaLink="false">8108f3d715395ba6</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:02 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>Raiders fans have petty motivation to stuff Pro Bowl ballot box for Broncos’ Bo Nix &amp;nbsp;&amp;nbsp; Just Blog Baby</description>
+    </item>
+    <item>
+      <title>Falcons Aren’t Closing the Book on Michael Penix Jr., and Tommy Rees Explains Why - Athlon Sports [Michael Penix]</title>
+      <link>https://news.google.com/rss/articles/CBMie0FVX3lxTFBPZW43eWwtX1Vubm8tTGFBSlNFWGxXS1ItZk55Snd0b3VZSWFVWl9lVWlSMTZpb2hmVXlkZGZjS3lSUFhtcTVWMG5ZMmVKUU5CcEMxMWdYLXZNdW1iNjhfTzEwWWpXY2hQZ1hqM0ZWRGs1UUdaWE9zb1Zlbw?oc=5</link>
+      <guid isPermaLink="false">f134583a38592a86</guid>
+      <pubDate>Thu, 17 Dec 2026 19:11:07 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>Falcons Aren’t Closing the Book on Michael Penix Jr., and Tommy Rees Explains Why &amp;nbsp;&amp;nbsp; Athlon Sports</description>
+    </item>
+    <item>
+      <title>Bo Nix reveals what gives him an edge over other QBs - AOL.com [Bo Nix]</title>
+      <link>https://news.google.com/rss/articles/CBMid0FVX3lxTFBZaEZYMnpZb0VlT3pqNU5jeUJtcWFaRXlNZFRMc1p2SzJOb29UbkNvaEw2d3Fad2I5N1RmOXhqcjFlamRObE83MWVTOXFCakFGYVpZc3pTRVZlMXJZZ3UtdGdiMUFSc2FjTS1QaDJkaUl0ZWh1NzFZ?oc=5</link>
+      <guid isPermaLink="false">5fcb74ab5e3987a1</guid>
+      <pubDate>Thu, 17 Dec 2026 18:50:37 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>Bo Nix reveals what gives him an edge over other QBs &amp;nbsp;&amp;nbsp; AOL.com</description>
+    </item>
+    <item>
+      <title>Green Bay Packers quarterback Jordan Love talks about running the football - USA Today [Jordan Love]</title>
+      <link>https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWWhCcHVpUGYxVGJJU2JIVnJveExWcS1OOXhKcHh4UmhPeVpfcHI4ektpNnYtUjJxeDhOUDNmd2w2cDRmZjJZTUtRdTlPMUxsNTZpZ0N4UEQ1bzAtbXUxYkZxRlA3b0tfY2JFQkY4WTYxbUZob2htd0NacVRjWUNHd25nOGl4MV9tWEwwUWw3azB3YURFd0dlS09vN0k5V0xSdDM5cUllZDdkQWNsOFJYRjlfUWxFMW5xcWpYWUg5UDZoelMtS3o1eEl6bkczUTJsdXdYeVgtOHY1X0RzWHpNVlJ3TQ?oc=5</link>
+      <guid isPermaLink="false">4568bb143b21fc93</guid>
+      <pubDate>Thu, 17 Dec 2026 16:26:09 GMT</pubDate>
+      <source>Google News: Nix, Love, Penix, Jeanty, Robinson</source>
+      <description>Green Bay Packers quarterback Jordan Love talks about running the football &amp;nbsp;&amp;nbsp; USA Today</description>
+    </item>
+    <item>
+      <title>Patriots coach Mike Vrabel clarifies TreVeyon Henderson comments - Patriots Wire [TreVeyon Henderson]</title>
+      <link>https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaFFUSU9XZldUSXIxT0JNQW9NZGloVkY1MDFuSEQ3RFpRd3FvaFFnMWg4TkstN2Fxamtrc08yak9jMDNCM280SWpVdFBmSUVIX1kzVTl1ZnNDcEVDcjdnVEJzVjJwRUVsTUt4bnp1UkVSaFFGeWpfYURyS1NWZDUxZktIcXVrMms1d2NOLVRKSWh6UkV6TjRoeW1Va09WMEtqb3RXbFM5aG9acmVMUmozbkg0MENNX1N4SkpkSU53RW1JOW9RcVRKQ2VuMllpa1JUMkZWa0pzVkdodw?oc=5</link>
+      <guid isPermaLink="false">be1f2c2595a86042</guid>
+      <pubDate>Thu, 17 Dec 2026 16:11:00 GMT</pubDate>
+      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
+      <description>Patriots coach Mike Vrabel clarifies TreVeyon Henderson comments &amp;nbsp;&amp;nbsp; Patriots Wire</description>
+    </item>
+    <item>
+      <title>Chase Brown Week 15 Outlook - Bengals at Panthers - FantasyPros [Chase Brown]</title>
+      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNjNxWURmQUpLQ1BjZmsxTkVOanlwTVlISGFja3dSZHVvUDdlRjFlSXY2VXd3Mk5GZnhIOWYtNHplN3hDaVlGTUg0Y1RkejZKWmJ5SzFPbGlBMHphc29fMlFjNzFMZVhILTNVaHFYblR5eTBwWVNYR0V3ckQ2dVc4V2tpMWRWeGl40gGOAUFVX3lxTFBTdFM0TkRaVWtLS0x4bldXUE00VTN3cW90Z3FNZ2VqUUlKOWNLU3VoN1JJQWtYVjVUaUNyQ1BibEd1cW1uWS1oUktWc0VndTVNX3FiNHNtaFUyZnhqMG4wX0U2QXBlRmlyV2Q2V0FNcWx5d2dzSldXUFRkWG5mSUZFUjJkM1VJMFRUT0pKeVE?oc=5</link>
+      <guid isPermaLink="false">a7850dc40e48e23d</guid>
+      <pubDate>Thu, 17 Dec 2026 18:35:00 GMT</pubDate>
+      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
+      <description>Chase Brown Week 15 Outlook - Bengals at Panthers &amp;nbsp;&amp;nbsp; FantasyPros</description>
+    </item>
+    <item>
+      <title>TreVeyon Henderson Injury: Could be activated for Monday&apos;s game - RotoWire [TreVeyon Henderson]</title>
+      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxQdC1sU2xVUUpHRS0wYXJXR2NmcTN6SWtxV0V6dU81QUJ0M2xzYnBiWnNhTlA1RVZ6TUwtel8wX3NTbVFzVzhZX0xpNkxoNENxYU9yekN3VVQ1NTlLNUFWOVBrUDdBWURVbVVfM041Ulg2Mlk0eENBUENkUUoyc3pkeHl2ZlNQZnAxWU9tbzZzMTNwb29GTy1sbjR1MERWMDBLOVZlajA1bzNpQmEzR0xiUTdB?oc=5</link>
+      <guid isPermaLink="false">e0927b90d40c72d4</guid>
+      <pubDate>Thu, 17 Dec 2026 17:16:00 GMT</pubDate>
+      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
+      <description>TreVeyon Henderson Injury: Could be activated for Monday&apos;s game &amp;nbsp;&amp;nbsp; RotoWire</description>
+    </item>
+    <item>
+      <title>Antonio Williams (knee) not practicing on Thursday - NBC Sports [Antonio Williams]</title>
+      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ0pjWE1aSFRzVEtwMzl3VXljbUtsZVF6bXlVdWU4b0hiNUR4c0xadzRVOE9qNzJvQmJOeWpCMmYtaFNtUG1iWC1rYmxnWHBkNnk0S3AyVkMzQnY1WXppWG04QUNydms1R0xBY1ZtNm0yeW9DcVZzd01WMWs2NUt5MEtJOXNtbElaZm1vUnVqTUlqTHc1eTBWUU8yTW5ZVkliTWV2cklLY0VMbU16dlc2SmhpV3U?oc=5</link>
+      <guid isPermaLink="false">9908de7595a8a373</guid>
+      <pubDate>Thu, 17 Dec 2026 17:33:59 GMT</pubDate>
+      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
+      <description>Antonio Williams (knee) not practicing on Thursday &amp;nbsp;&amp;nbsp; NBC Sports</description>
+    </item>
+    <item>
+      <title>Patriots trade for A.J. Brown looks more disastrous after wild stat is revealed - Yahoo Sports [A.J. Brown]</title>
+      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeUtQWGNrSjdUZHFwemo4X2dhT0sxc0toMmRuNlVkYWx3c3ptZ09ZYWRFY29jTi0xdEctN3J1c09zTlY5SDBZR2U3dVh0TTJxWmRVTm5aNkI2cFJyUXg5OUtEaHdDNVBNY1FiaUVzMkFoN0JhaUxPME5pRG41M21nNE9YekctZ1lk?oc=5</link>
+      <guid isPermaLink="false">4a9dd1e73387b2df</guid>
+      <pubDate>Thu, 17 Dec 2026 17:29:31 GMT</pubDate>
+      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
+      <description>Patriots trade for A.J. Brown looks more disastrous after wild stat is revealed &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>A.J. Brown&apos;s first Patriots season leaves fans with more questions than answers - Musket Fire [A.J. Brown]</title>
+      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmpsSmV6WWwtWUZxQU8wVXA0TGd3WkZNRWlBdC1VSzBXd2F0QnhKNWZDV1JuUGcxSmxIdGFOdkw4ZUVkYk5CQ0o2TFNnTDBDejJQV0xFSU1Hbm9mVWNzVDd5UmlldmtRT2ZBejBpeTg5MDJUSVhDcWFQbjcwUENDZ2t2NFJWRzFBRUpEYXJ1cklPQW1ndE1jS25kLUNjVDV4ZWttMTRzdk93UzQ1b2l5X0pValI?oc=5</link>
+      <guid isPermaLink="false">82789d603d1de83a</guid>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
+      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
+      <description>A.J. Brown&apos;s first Patriots season leaves fans with more questions than answers &amp;nbsp;&amp;nbsp; Musket Fire</description>
+    </item>
+    <item>
+      <title>Antonio Williams Sitting out Thursday&apos;s practice - Fantasy Footballers Podcast [Antonio Williams]</title>
+      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxNY1pKdmNIZkdBTTJpblVIVFUxQmw0RC1oWTVDeEZsUDRXejlZdlBUWHlOTzZFSUZhSTMwT1diVWkzY081cXViRTE4cTFrUWo2Q0JpaTF3bFdDQjBBWk56UUR3dFJfVEtpTkZtaGFRRWxYM05RR1RQM2J2ZVNvX2RrdHlWb29BdG1ma0hjRy1JZE5mZDNNOWRPd2p2Q2dTNi1BT1E?oc=5</link>
+      <guid isPermaLink="false">140aa263789df2f7</guid>
+      <pubDate>Thu, 17 Dec 2026 17:27:21 GMT</pubDate>
+      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
+      <description>Antonio Williams Sitting out Thursday&apos;s practice &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
+    </item>
+    <item>
+      <title>Antonio Williams (knee) not practicing Thursday - FantasyPros [Antonio Williams]</title>
+      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlE0LWtyM1BLZ2Y1WXB0WHp4ejBmbTBBVWdnN0pONS1pQmhFY1VTRnJhNmswZ1MtWFU3Yk43WlFRai0tbnJ1Q0lMdnlfd1FudUFCU2s0Rmpma09JY1NDaUFOQUNKQ1FuaHh1R2Q2d28tVlpWTGVrckJrN2xvbzduSVBodGxMZWpoSTEwWkNVYV9lVmRacW5ZMNIBngFBVV95cUxQbnJsMzZjX0FNaVc2UkZIMTByQWRya3pMMFRFcDV6cHJaY3I1YUdHbFVQTEp0dGhJMU5IMHJNXzNRWktoUks4M3c3UkdtNFMwU3ZvZ1lQcVZNdXNkMkhETFVTQkRsVGFlZDhZMXg0SWxSdHJGR2NmSE1YT2N0a0h0X1VwTkQ4N0h3ZEtlMmkzN2ZpVnVDVVVVMU96YUMtdw?oc=5</link>
+      <guid isPermaLink="false">16c6a769d98c9ba6</guid>
+      <pubDate>Thu, 17 Dec 2026 17:44:27 GMT</pubDate>
+      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
+      <description>Antonio Williams (knee) not practicing Thursday &amp;nbsp;&amp;nbsp; FantasyPros</description>
+    </item>
+    <item>
+      <title>Titans&apos; Carnell Tate erasing A.J. Brown-related angst at last - Nashville Post [A.J. Brown]</title>
+      <link>https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ2k0NUtqTERsWnV3LWduaEFqU2ZkNFBhNXA5NWxBeHI3YUEyUDRFcVpmNFQ2NnZQZlNfQzdFdUdEbHFPbEgybkQxMFNUSGMxdnl1YUtjS0hwR2I4VzN0THpsMWI2R2tTMnhWdndtcnJVNHBsWlk1UEswTjBjbGE5aFVGNTFqcWZPZGpkbG12dUFvbGR6SGhoYmZaZkFabGd0U3pPUzNpYnc1R2RNbW1RT3Z3TDJuR0lqcEVKSXFxT3oyMEpaNWpmbmRQUi14blZsczNNNF9hYW5iVlEyWWhv?oc=5</link>
+      <guid isPermaLink="false">34cfd9e028516373</guid>
+      <pubDate>Thu, 17 Dec 2026 19:15:00 GMT</pubDate>
+      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
+      <description>Titans&apos; Carnell Tate erasing A.J. Brown-related angst at last &amp;nbsp;&amp;nbsp; Nashville Post</description>
+    </item>
+    <item>
+      <title>Breer: A.J. Brown Not Guaranteed To Be With Patriots In 2027? - NFLTradeRumors.co [A.J. Brown]</title>
+      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxNVnRTc3A3UUFuNFI3bkljaTRlMmQzSzMwTVdLVTBEWk5rcXVjSEVEVVoxa29sWXhOSFNna3h2TDM4M0J2WEtuVmdlRmctXzN4bW1RMzdabDYwSUdWQjQ2Q1puM3ZaMEhtX3Mzd1pjZVdoNkQ3RS1EaGJjdWRyYWpqSFdSeEtkeGE1T2hMNk9R?oc=5</link>
+      <guid isPermaLink="false">81d361ab7d39911b</guid>
+      <pubDate>Thu, 17 Dec 2026 17:14:59 GMT</pubDate>
+      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
+      <description>Breer: A.J. Brown Not Guaranteed To Be With Patriots In 2027? &amp;nbsp;&amp;nbsp; NFLTradeRumors.co</description>
+    </item>
+    <item>
+      <title>Antonio Williams misses practice on Thursday - AOL.com [Antonio Williams]</title>
+      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxOLXYzX1B4SnoweXFpTHVHM2dkNlhNbFZ3N0xtZnFPN2xjWlh2R0EwTVVqeFdocXVwdnJ5M3Rzb3dnR1ozY2RSWHZIZ0NONEtpOE1kTjVkcGY4ZGhWQnVKVk8wNll6T2J6WHBIUEk5dGk1R1RISmJjTEFhM0lpNlRVOVVDei1uZHBzRGl5RUN3?oc=5</link>
+      <guid isPermaLink="false">6c4543380ef58d02</guid>
+      <pubDate>Thu, 17 Dec 2026 19:39:33 GMT</pubDate>
+      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
+      <description>Antonio Williams misses practice on Thursday &amp;nbsp;&amp;nbsp; AOL.com</description>
+    </item>
+    <item>
+      <title>Some in Patriots Organization Questioned First-Round Price for A.J. Brown, Insider Says - Athlon Sports [A.J. Brown]</title>
+      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxONExpME03ZmFNY1FscFI4N2c3NnNlVXlfUFBiRGlNaFNLQ2VlMlBuZExLRndUTWhfVkd1T3BTWkkwNVVxejAycmNKUXd2d1YxRmhMWC1KWHN5VkRienJBT2x0c0t4OEFXVW1OVTFDRE0yT1c2TDBrek9pY0xLQVF6ZDc1Ym1QdmM?oc=5</link>
+      <guid isPermaLink="false">20fc7f8bfb775653</guid>
+      <pubDate>Thu, 17 Dec 2026 19:32:38 GMT</pubDate>
+      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
+      <description>Some in Patriots Organization Questioned First-Round Price for A.J. Brown, Insider Says &amp;nbsp;&amp;nbsp; Athlon Sports</description>
+    </item>
+    <item>
+      <title>What is next for the Patriots and A.J. Brown? Ninkovich joins! - BVM Sports [A.J. Brown]</title>
+      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxNMjltZUw3aWVlX0hvdjRIdVBPOGNUcldGSV9HWVd2b1Q0NmVZY0tja2l5Z0xLUW5iMjNDLXZRaVpsNXd1NG8xRDIzX1lOX1VmWnlrLUM1Z2xCSjJvM0ROeUpqSGpuMkNmNFh5bWRDQkhtQi05dERCWTNsc1RVTTd5RTJZQzR5ZnpIblB2bjR3elg2WV8taTU0LQ?oc=5</link>
+      <guid isPermaLink="false">b425092d0342023a</guid>
+      <pubDate>Thu, 17 Dec 2026 16:20:26 GMT</pubDate>
+      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
+      <description>What is next for the Patriots and A.J. Brown? Ninkovich joins! &amp;nbsp;&amp;nbsp; BVM Sports</description>
+    </item>
+    <item>
+      <title>Emeka Egbuka - Fantasy Football Fallers, Bust Candidates for Week 15 (2026)? - NFL News - RotoBaller [Emeka Egbuka]</title>
+      <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxQNUcza1FNN044V1E2alBNaWJmeE15UUp4SERSWE9TVnhJYkJQT3FsS1kwdHFaS3VjVzIwUkhKLXNMem9xSHhJT01yb0RoQnlsWUxmcHdtc0hGZUJIOENsSElHWGVIQXNXd1diMWNnb1dzdkZSLVpFTElETkhOUVgzNnVuei1zTXRhdWtkQmo5bk0zVW1zN1ZlUDdweXdJN3NmSTY4R3diUzZrNlJsMEN6S09aZ2lBS1dqaGJxQ1BQMA?oc=5</link>
+      <guid isPermaLink="false">e1a908af81d4a2e7</guid>
+      <pubDate>Thu, 17 Dec 2026 16:49:18 GMT</pubDate>
+      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
+      <description>Emeka Egbuka - Fantasy Football Fallers, Bust Candidates for Week 15 (2026)? - NFL News &amp;nbsp;&amp;nbsp; RotoBaller</description>
+    </item>
+    <item>
+      <title>Colston Loveland (knee) ruled out for Week 15 - FantasyPros [Colston Loveland]</title>
+      <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxObUtkTGZWeE95Tzh6cm1NMDFncURndEM4c1BtMXNsNmNVRVFsbkI2dEh3OHBiRjdDQ2htemd0QWpZVmF2U2JIcGpNWDdPVDFOMERTei0yQVpxX3pDdGJVdVRvd05LN2huSWtaOUw4Z21IMmZHZ2ZTNWlLSV9WNlViMlQ3eU1jN2VPQzU3c0N6T1_SAZYBQVVfeXFMUHM3V1JIOWVMaGhiS29PNC1GTmp5WTVsSnBIdVBxT19XWWR6WjhaMndnNW9kaGVVQVUyVnpVaHp3Y004Zjhpanh3RGdCVTNxa3J6QnBUTVB4cXI0MF9rb3FCODQ2X3JPblk5aFQzZGFaQUJBTHAzUmZCbTJ2NnpLU0NWa0I1WUlkaEY1Z0pNUnJ6MGxCOXF3?oc=5</link>
+      <guid isPermaLink="false">2224f479fc4c71a2</guid>
+      <pubDate>Thu, 17 Dec 2026 19:39:03 GMT</pubDate>
+      <source>Google News: McConkey, Lemon, Golden, Virgil, Loveland</source>
+      <description>Colston Loveland (knee) ruled out for Week 15 &amp;nbsp;&amp;nbsp; FantasyPros</description>
+    </item>
+    <item>
+      <title>Bears&apos; Final Week 15 Injury Report: D&apos;Andre Swift, Colston Loveland, Coby Bryant Updates &amp; More - Sports Illustrated [Colston Loveland]</title>
+      <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUWxldDQyVndMRDNsZUIzY2xKanpPUXBLZ3pKMDljWGpza2daMlpTa1BVZWw5dnI4ZlVjUU9SZWFZcGJvaGpBZEFCVVdhY1p4bTN5RWtVZS1iNlhqWGhObThuR3VhVXRIU2FtcktEZ3JEMElrN21pR0xZRW5vdVlpTnFkWS1jTEJyWVlDUXRpeUFXNDU0NWt3Q19mS3duUkNGR19UVG1saTVwWEJNTnJqYnY1c2RGNmRaaFF5cndxWkE?oc=5</link>
+      <guid isPermaLink="false">b87bf62d3271cbdc</guid>
+      <pubDate>Thu, 17 Dec 2026 19:51:10 GMT</pubDate>
+      <source>Google News: McConkey, Lemon, Golden, Virgil, Loveland</source>
+      <description>Bears&apos; Final Week 15 Injury Report: D&apos;Andre Swift, Colston Loveland, Coby Bryant Updates &amp; More &amp;nbsp;&amp;nbsp; Sports Illustrated</description>
+    </item>
+    <item>
+      <title>Week 15 Matthew Golden Fantasy Start or Sit 2026 - Yahoo Sports [Matthew Golden]</title>
+      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxQd216eGNsMEdwUkRVNGQ0MnR6NV8yMmxhM09yUjhuY0RPd3RYcThLdjUwUDZlRWZYenk4Y25raWFwYXR0Q0pVTmZPLURzTG9lU1puNjBGYUxYQzcxUTBBM2hTcmF1X1NBaVpaVEEtYTZ1dnh1UW5jal9iYXJCRXFnUksxcU5lYXdGZEdqVnB3?oc=5</link>
+      <guid isPermaLink="false">9d43d2e6af9fa79d</guid>
+      <pubDate>Thu, 17 Dec 2026 20:09:55 GMT</pubDate>
+      <source>Google News: McConkey, Lemon, Golden, Virgil, Loveland</source>
+      <description>Week 15 Matthew Golden Fantasy Start or Sit 2026 &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Trey McBride goes through Kedon Slovis&apos; touchdown throws down the seem to him and Reggie Virgil #nfl - Arizona Sports [Reggie Virgil]</title>
+      <link>https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYnpmMGFnSjZ5M0J0d05PVmlnQzdTblF2dlhsUDZzRU51dkFVRXRtanA2MU9Db01ZVVZSdzFCM0JrYzh4NEFTZi1XS3BpOHI0WmVEbkdKZXZ0OFdwUUFhSU1aa29WTlh5WlV0SzFBVDlfMk1KMVBnR0NtNDExNTNQTUEwdVBDNkxxZWMxcWlQanJDS2FfT1paVGl1V3JYY2NRMXlMVUlvcEl4XzUzZk9qbUp0bzJQd0dOLU5Lei15M0c1RGc2Y1hGZmltaE02ZjJ3YUQxOHR3azZNTGJmcE9faFNZT2FQWjdyZ3piTTRxMzczZUpTc2ZkdzlNcw?oc=5</link>
+      <guid isPermaLink="false">c50ace4ee10f3fce</guid>
+      <pubDate>Thu, 17 Dec 2026 19:49:35 GMT</pubDate>
+      <source>Google News: McConkey, Lemon, Golden, Virgil, Loveland</source>
+      <description>Trey McBride goes through Kedon Slovis&apos; touchdown throws down the seem to him and Reggie Virgil #nfl &amp;nbsp;&amp;nbsp; Arizona Sports</description>
+    </item>
+    <item>
+      <title>Bears Announce Final Colston Loveland Decision Ahead of Crucial Bills Showdown - Heavy.com [Colston Loveland]</title>
+      <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxOdmVnWW9tMGcydXRrdFhXYzQwdDRNQ1N3and6d0JiTG1XeHVnc0x2WjVjS2lVc01qWmV4X3pESmh2d001SHhpenZzQ1hZNFRrZjdpZ1JXazlFTUh1ZXRMd2xMeFkwZVR2QW5HaWZaZC1CWE9zcDhKLWZsMWJ2eHlTa20yZ2VMbTl5bENkR1BVR0dMZw?oc=5</link>
+      <guid isPermaLink="false">e387662d3682309f</guid>
+      <pubDate>Thu, 17 Dec 2026 19:55:14 GMT</pubDate>
+      <source>Google News: McConkey, Lemon, Golden, Virgil, Loveland</source>
+      <description>Bears Announce Final Colston Loveland Decision Ahead of Crucial Bills Showdown &amp;nbsp;&amp;nbsp; Heavy.com</description>
+    </item>
+    <item>
+      <title>Packers’ Matthew Golden committed to helping others through his new foundation - USA Today [Matthew Golden]</title>
+      <link>https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcEkxckV1RUswNkxsZEtVMXpBWnFic1c1elZ3aUF5bS05QlpiMkhTYkVCbjJxMF9jUV82bDJMQkt4ZzhCRk50TllORnZFTW9UanlnZWhkWHRzYnZqM25Ia0FBeFVYUUZlblhiTjFRYmYtOUo2bFhCLVdCbHBhN0NqMTZfRnYxM3d0Wmp6TTFIQVItME5jNHZYVWRianVkZUdlYXdjdjJGYlR4U055OXd5RGdScVc0aGx2S1Z1d3NSN0RISzRNdWJjZmstdmo4YWludlYzRXhYMzFSVU5jWjR0QmVkeHZDMjVWNXgzcjVWMURWWHlvT2hHdEZfRQ?oc=5</link>
+      <guid isPermaLink="false">9fa97f415af89cc3</guid>
+      <pubDate>Thu, 17 Dec 2026 16:06:22 GMT</pubDate>
+      <source>Google News: McConkey, Lemon, Golden, Virgil, Loveland</source>
+      <description>Packers’ Matthew Golden committed to helping others through his new foundation &amp;nbsp;&amp;nbsp; USA Today</description>
+    </item>
+    <item>
+      <title>Who Should I Start for Week 15? Ladd McConkey, Mike Evans, Omarion Hampton, Deebo Samuel Sr., Keenan Allen, Quentin Johnston, Tre&apos; Harris, Demarcus Robinson, Kaelon Black - RotoBaller [Ladd McConkey]</title>
+      <link>https://news.google.com/rss/articles/CBMinwJBVV95cUxNQmsteWZUT29JRmppcVIwZmNQOFQ2YVB4NGJUSmZXcEp5V3h1TnJ4OHN2ZUwtRHVhbFBRYVdJY2dnMm1fdnZUdnQ3ZUN0a3dkOXNFVExLdHJlODVVMmNCQi1sUENyemZ5LUZpM2JjcFJDUVBjbk4wTkJzYWlycHp6OWpjNHRCSXBMa25Xai1WeEh1dWg0V1B0Ty1DbHFtekJiYWZ4X19uVVZoVURHTkE1TGRVb2g1SkRDSGNOamZha3QtbUgtLVlWREE1cHBaT0JEYmN4cUdGamh2MzlyNW9KSU9fVUQxY0d3elZ0MDlORDFCM1J2dzF2YmE5cUVweTd0UGotbFJmZ0FZNHhralVWNENpcG1jVEpueHUwSTk1OA?oc=5</link>
+      <guid isPermaLink="false">289510d8f7bc882d</guid>
+      <pubDate>Thu, 17 Dec 2026 16:28:47 GMT</pubDate>
+      <source>Google News: McConkey, Lemon, Golden, Virgil, Loveland</source>
+      <description>Who Should I Start for Week 15? Ladd McConkey, Mike Evans, Omarion Hampton, Deebo Samuel Sr., Keenan Allen, Quentin Johnston, Tre&apos; Harris, Demarcus Robinson, Kaelon Black &amp;nbsp;&amp;nbsp; RotoBaller</description>
+    </item>
+    <item>
+      <title>Who Should I Start for Week 15? Cooper Kupp, Makai Lemon, DJ Moore, Khalil Shakir, Luther Burden III, Kaytron Allen, Jonah Coleman, Jaylen Wright, RJ Harvey - RotoBaller [Makai Lemon]</title>
+      <link>https://news.google.com/rss/articles/CBMijwJBVV95cUxPYW9adnotWlZfRHFrcDlTOW9nN2F2UjdTdHF6U0pEcWJIdXZaVHNmcERnSjBvQWpuMFhtZlhvZHRkd01rcnRrTk02cUdlZUh3TzROaVZESFFmb014cWN0Q1kxN3RwbkVpYXQwekIwN2pFdVNfekFVWnJPcHkxU1dINFRUOVl4QnI3Qk1VUUFiaTFEemdaUXdKTW45N2JDWndLdzl3ZHRndDA4Ykg0T0MwMHJDUlFZeDNQUExDQnhtM2NyY08zSnBHUzVDLVlIQ1VTWUgyV191dnliaWlsdGxabkYySFVXT29BNVhSWmJ3MmF0U1FiUXFqc3NqWlhJWjB4Yld4NDVPZEN1aGxVZzY0?oc=5</link>
+      <guid isPermaLink="false">33adfaa49496781f</guid>
+      <pubDate>Thu, 17 Dec 2026 16:35:37 GMT</pubDate>
+      <source>Google News: McConkey, Lemon, Golden, Virgil, Loveland</source>
+      <description>Who Should I Start for Week 15? Cooper Kupp, Makai Lemon, DJ Moore, Khalil Shakir, Luther Burden III, Kaytron Allen, Jonah Coleman, Jaylen Wright, RJ Harvey &amp;nbsp;&amp;nbsp; RotoBaller</description>
+    </item>
+    <item>
+      <title>Kyle Pitts Sr. Remains limited in practice - Fantasy Footballers Podcast [Kyle Pitts]</title>
+      <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxOTjNVei1YOTkyUS1jVXlfbXNEN2FDZmJNS0xSRkhuQXNrVnprcUNfeWNZeEg3ei1Pa1NpblBHYVozazlzODk3dTN5aFdJcXVPeUFuNFRCSlJ2eG1kcXh6TUpSbnlibHl4SktHb3RrMlpDMGp5RkJBeVp6RzRwczQtWE5lZG5KdWVlU3h2ZjhXWmUwRmM?oc=5</link>
+      <guid isPermaLink="false">1e06f6a1e665f9fc</guid>
+      <pubDate>Thu, 17 Dec 2026 20:16:45 GMT</pubDate>
+      <source>Google News: Raridon, Sadiq, Pitts</source>
+      <description>Kyle Pitts Sr. Remains limited in practice &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
+    </item>
+    <item>
+      <title>Falcons&apos; Kyle Pitts: Remains limited in practice - CBS Sports [Kyle Pitts]</title>
+      <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxQZUtfRVo3dzBDcHYxdFNaUVhlSkJSRUJ2OUZfZlcxeG5hOW1XQ0dOSXlYZ0V5aEtqbEFnNUFzWVZzSlhyZE5lci1QYlJXOElvRjA4QkNrVERlSnd1VEwzNGFBSlBPZjQxTlEwRHF1WWk5bXJtME1uYW1XSlJTSHBKZm5LZ3ZWdjNrU3hVMV85QjFNWDFJR1dCYjZnbw?oc=5</link>
+      <guid isPermaLink="false">cc59848bb72ae91a</guid>
+      <pubDate>Thu, 17 Dec 2026 20:08:06 GMT</pubDate>
+      <source>Google News: Raridon, Sadiq, Pitts</source>
+      <description>Falcons&apos; Kyle Pitts: Remains limited in practice &amp;nbsp;&amp;nbsp; CBS Sports</description>
+    </item>
+    <item>
+      <title>Kyle Pitts Injury: Remains limited in practice - RotoWire [Kyle Pitts]</title>
+      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmo0UWdDZW9ienRPS3dvNjBhMVQ2Mk11SEt2ZFBoaW9zZjdVQ0docEpxcGtGbVZ1Z1U0eTR3aHZvM2toNjBqUDNhRGQzZU43UllGc1JXNi1reXRYS05hRVBseVl6WXFsVWpMUXBiUUJBdG5NSkhEclNUcjFzYkpTUEpBN05nNUhpYVUtYXJMcUg2MFdBeFVMeF80aG4?oc=5</link>
+      <guid isPermaLink="false">4e5e3c89fb125c5f</guid>
+      <pubDate>Thu, 17 Dec 2026 20:08:06 GMT</pubDate>
+      <source>Google News: Raridon, Sadiq, Pitts</source>
+      <description>Kyle Pitts Injury: Remains limited in practice &amp;nbsp;&amp;nbsp; RotoWire</description>
+    </item>
+    <item>
+      <title>Falcons Injury Report: Brian Robinson Returns, Kyle Pitts Limited - BVM Sports [Brian Robinson, Kyle Pitts]</title>
+      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxOWk9SVmNpMUx3ZWhFNHprUVdFdjBJWDQwb3VGdWlxUEMxcUEwcmdETFd2djFpS2lWcGdaUUY0bWpfRXU2WGZxZEo4OFFvak1mM2w5LWJlMllINW8tMGxockgxT0Q0bXlCR2xndGxjekduNUk5eksyYl9HdUZ2X3hBZTItQ3htaks5LVViNGhBUkRCMTFEcU5zUDl0dW12Zw?oc=5</link>
+      <guid isPermaLink="false">46d0f7429c0450c0</guid>
+      <pubDate>Wed, 16 Dec 2026 21:20:10 GMT</pubDate>
+      <source>Google News: Raridon, Sadiq, Pitts</source>
+      <description>Falcons Injury Report: Brian Robinson Returns, Kyle Pitts Limited &amp;nbsp;&amp;nbsp; BVM Sports</description>
+    </item>
+    <item>
+      <title>Falcons injury report: 13 players limited in Thursday practice - Atlanta Falcons [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMirwFBVV95cUxOMk13UHF0VWQ4elhGU3g0MHVKZldaZGItdkZWNll5cDhtSWwtWXFjQmZSOUVjTDN5eDJ0SmJxX282SzNod0hqU3dReVZ4dFVjWFRUSFlNd2lvWTBFX283X2hoQm1UOTdBWFpFcGhZSVdFQWY2QjcwbkNYdjZ0RzJBOURYdjRNVWIxckRmeGN2ZUNMc0MzM0VGblBoa0Ixem9TRWZVM0pJak9HaXNGRDhz?oc=5</link>
+      <guid isPermaLink="false">5e7729b3d0056f03</guid>
+      <pubDate>Thu, 17 Dec 2026 20:07:50 GMT</pubDate>
+      <source>Google News: Atlanta Falcons</source>
+      <description>Falcons injury report: 13 players limited in Thursday practice &amp;nbsp;&amp;nbsp; Atlanta Falcons</description>
+    </item>
+    <item>
+      <title>Falcons RB Bijan Robinson Gives Strong Statement on Demanding More Touches - Heavy.com [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxPdGJxb1gxUnJxcGlvaDFPOVVnWjlua1c1OGktRUFQdFFzOUlqVlRWS21NSk5TS3k4OWhqanRqUG5LOHBBQTgtMlJ5U3BLZm0wWXFfUzdXakd4dXZQeHNSS1lKc09oT2laNDRIQzlfby1vNGtsODVxWnA3dDlxRUJLWUdUS0VLY0xLMjdrSFppNEhhbjdmc3c?oc=5</link>
+      <guid isPermaLink="false">a6ca880f6f09cf8e</guid>
+      <pubDate>Thu, 17 Dec 2026 18:25:48 GMT</pubDate>
+      <source>Google News: Atlanta Falcons</source>
+      <description>Falcons RB Bijan Robinson Gives Strong Statement on Demanding More Touches &amp;nbsp;&amp;nbsp; Heavy.com</description>
+    </item>
+    <item>
+      <title>Week 15 Thursday Injury Report: Five still held out - Carolina Panthers [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxQV2ZvUVZVV0VMaUNlRlpzbDBkYXppN3IyVGM3R0NpT1FTMkNmMm1NRzdud2J1WU02cVYza1puc3BFeFFkc0VITXpucWFVN2NFYWw1TXZ2eWl5OWl3QWViNTRubmd2QVBRWDFzbDJwajYwY3NoY1RHazRfdTU2bnJadVdBNjhFbkE?oc=5</link>
+      <guid isPermaLink="false">7821f44c03e0508a</guid>
+      <pubDate>Thu, 17 Dec 2026 19:58:18 GMT</pubDate>
+      <source>Google News: Carolina Panthers</source>
+      <description>Week 15 Thursday Injury Report: Five still held out &amp;nbsp;&amp;nbsp; Carolina Panthers</description>
+    </item>
+    <item>
+      <title>Chicago Bears vs. Buffalo Bills week 15 game preview - Windy City Gridiron [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMinwJBVV95cUxNQjg2N3FpZWI3TGE1c3M1aXdJTnozT1RmV0Y0NUJ4cXpRLUZDS2t0NGVnSUFCRE9JWm5WRVQtSmlCZnA0SElTMEJSV2FlbnpvWjdtbXhLMExTR3BMXzRUdEFoWURwekZXMWhrQ3B0aW9HdE9mbHJoT2RtN3U4VURaeUE3TVNWNE5LdllRVzNoNHF6RHY0Wms5aWE3LVl3V0Q1YjFNa3JFdmdfT0pYX3RVZzhpTWR6ZjBrR051UG55V1pBSS1XZFh5cThMT2dGRG5TTzRTbFpyODMzcDJhMk16NXJTVzJGMzJSek5nZm9yWFQ5TmFIR0lBRUx5SkhqVENRajVVUTM0S0tzSFR3OUl3amFRbTkyb0Q4MXdJUVB1Yw?oc=5</link>
+      <guid isPermaLink="false">a16083b8b1663147</guid>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+      <source>Google News: Chicago Bears</source>
+      <description>Chicago Bears vs. Buffalo Bills week 15 game preview &amp;nbsp;&amp;nbsp; Windy City Gridiron Chicago Bears visit Buffalo Bills in potential Super Bowl preview with both teams at 11-2 &amp;nbsp;&amp;nbsp; Fox News Bears vs. Bills Injury Report: Chicago has 4 out, Austin Booker questionable &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Week 15 Chicago Bears Injury Report: Four Players Ruled Out, Booker and Bryant Questionable - Bleacher Nation [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE5mYVlGQVV4N1pES2lWb1VfVFNVYUM4d01GS0s4aG1fZWhWc01vSHZFMXZsdWVQd1Yxdk1Ba01VcGtZd2t2Uk91MTVYOXFDVVN1SGVTb3FfVnN2OHk4aHlxNDQ4Vl9MUXlndUhvWU1abnNHN0x1UFZLdWx2bWNRamM?oc=5</link>
+      <guid isPermaLink="false">218a2c6593399501</guid>
+      <pubDate>Thu, 17 Dec 2026 19:50:40 GMT</pubDate>
+      <source>Google News: Chicago Bears</source>
+      <description>Week 15 Chicago Bears Injury Report: Four Players Ruled Out, Booker and Bryant Questionable &amp;nbsp;&amp;nbsp; Bleacher Nation</description>
+    </item>
+    <item>
+      <title>Bears final injury report reveals good and bad news for Week 15 vs. Bills - Yahoo Sports [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxQWlN1dGtmMkJFMEYxeXY2YkhBMldpbTJVLVZVTjhCWW9Tc09WRWtzNjdKVkp0NGtsZWVPRGJ0MVNZRVozb0owLVppN3VEQi00VVROd25WcEpUWjQxekRCVzU5VFJjckl1b2NWV01qcVBmV2pLdzlYQnNqT2F1aE1JRmcyMmZXOXdneGJWOWNITQ?oc=5</link>
+      <guid isPermaLink="false">dd6c31cf7a6c69f1</guid>
+      <pubDate>Thu, 17 Dec 2026 19:45:02 GMT</pubDate>
+      <source>Google News: Chicago Bears</source>
+      <description>Bears final injury report reveals good and bad news for Week 15 vs. Bills &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Bears final injury report: Game designations for Week 15 vs. Bills - Yahoo Sports [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUDFNbWZRU1VWT2QzR1EzNDU3dm9wQ3h3ZHBkc0wxRlN6d2x1NElmcVBtWk9SMVU4M1NZZnVDTGFWbEVIempaMkpRelRCYlMyUGpRTDlYUHJ2Mm9QQWdpcjJKdGFwazdDZWxHenhJR1hxVjgwbEZYeHB4V3BSbmF3MV8zeEFpN1c1eUFr?oc=5</link>
+      <guid isPermaLink="false">0fc2afb89943734a</guid>
+      <pubDate>Thu, 17 Dec 2026 19:29:19 GMT</pubDate>
+      <source>Google News: Chicago Bears</source>
+      <description>Bears final injury report: Game designations for Week 15 vs. Bills &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Tom Brady gives ‘a lot of credit’ to Broncos quarterback Bo Nix - Yahoo Sports [Bo Nix]</title>
+      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxOakpHZzZkRWRfblBvQmppWHRRcE45QldYejRDRlpVamgzWVF3SXF2eVpoejdnSmNUcTRSWm9VQmJBOXRKZ09zanp5LXJkQmotaXJjRFZDd0xZa19ZclduS05TXzBsTVRnMGtkeHpQRzRvT05qVnMwUnF5SnF0RGNIOEhlc1IyUQ?oc=5</link>
+      <guid isPermaLink="false">b0c66c12232ccbfd</guid>
+      <pubDate>Thu, 17 Dec 2026 19:33:18 GMT</pubDate>
+      <source>Google News: Denver Broncos</source>
+      <description>Tom Brady gives ‘a lot of credit’ to Broncos quarterback Bo Nix &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Lions promote Beachum and Hubbard to active roster - The Detroit Lions Podcast [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxQdVZnbkF0bFQ4SkN0VnpKVWluRXBycXFoTkJ2ZnBUQlJNalR6eEZWS1lncmY3UGphS2RvQktqNFZyR0NCODRGRGNsQ1FheUh6WHFFVVJEWGNONlFLbmVONkRpVVkyZTZTUnNIOHd0QURPdktnZ2p4YXRBSUdFOVpLbmh3S245U2o2RDFpMTBtSGxWZDl3QUNGQk8wcjRPd0pLcHZvaEEwX3oxeUZsa2c?oc=5</link>
+      <guid isPermaLink="false">f977e84ad3df437a</guid>
+      <pubDate>Thu, 17 Dec 2026 11:27:49 GMT</pubDate>
+      <source>Google News: Detroit Lions</source>
+      <description>Lions promote Beachum and Hubbard to active roster &amp;nbsp;&amp;nbsp; The Detroit Lions Podcast</description>
+    </item>
+    <item>
+      <title>Week 11 Injury Report | Texans vs Colts - Houston Texans [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMifEFVX3lxTFBjVEpiR3gwUjFxUW9xVEJkOUNPSlRoek11N05NcEk4WHV1aGNlSl9FdXBOeC15aTVFM2Jockl2ek8tYWNqTnoyYUZJQ1dkWHFVSk96a19YcDBEeDdqa1J4aTFmLUMxN1g5OUVXMTdYVTY2TDRzaHQ3WGVBc2I?oc=5</link>
+      <guid isPermaLink="false">57dfb3394d98615b</guid>
+      <pubDate>Mon, 16 Nov 2026 08:00:00 GMT</pubDate>
+      <source>Google News: Houston Texans</source>
+      <description>Week 11 Injury Report | Texans vs Colts &amp;nbsp;&amp;nbsp; Houston Texans</description>
+    </item>
+    <item>
+      <title>Bills Quickly Snatch Recently Released Patriots Safety: Report - Yahoo Sports [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEtiMlhxWnJnbjBWNy1wMTh1WkxiZ1ZCd1hyODRUSW9yZ0EyMVFFOU5yWWF0VmtnSGgxRzkyRUZBOXR6dVRFM2I3QTRkX2lIZ2pfb215UnAzdzI2cVRaanVkeDZ1a00xbWlXcUl1RENlRnpVY0xuMUhYRmlQSDFNVFVTMDhYVDNYNmRtNVk0ZlE4NHRCR2c?oc=5</link>
+      <guid isPermaLink="false">9cf760cf7ecd440f</guid>
+      <pubDate>Thu, 17 Dec 2026 17:33:28 GMT</pubDate>
+      <source>Google News: New England Patriots</source>
+      <description>Bills Quickly Snatch Recently Released Patriots Safety: Report &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Patriots add tight end to practice squad - 98.5 The Sports Hub [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxNY0VvVGtEOG5zU1Zuc2Y3ZGtldWlPQTFmQjBHLU41bFJtNWRraXA0QjBObm9LcGxHRWNhOVRqeENmY1FOOUJIR1g4V3VCZW1RRWhnTmx6c3JHQzI5N2hlNVB6LVkwd0NqNjNLWHpEMHgtT09HT2lnRW9EZDlZRDBYOGRFWlRGYTQ?oc=5</link>
+      <guid isPermaLink="false">2f779acf6f9e34f7</guid>
+      <pubDate>Thu, 17 Dec 2026 18:51:54 GMT</pubDate>
+      <source>Google News: New England Patriots</source>
+      <description>Patriots add tight end to practice squad &amp;nbsp;&amp;nbsp; 98.5 The Sports Hub</description>
+    </item>
+    <item>
+      <title>Patriots OC Josh McDaniels Not Spotted at Practice as QB Tommy DeVito&apos;s Workload Limited - Sports Illustrated [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcGpoU3czU3p4VVN2Ukt0MHFRb20zZ1gyV3g5ZnM2S0dwSEtNZF9mZ3VTQzFhaW15dkk5Nnp2Zl96bWotb0xrYTR1eWV4dkZUUzdkM3N1M25qODVWZDlMN3NZdDZOdE45a3haZVhiOWNBN25lNEJsMlpKZFotVHFOazFUNmZ4TDViZU5teXZlU0ZRSk5GWk1wdGVxUUZWVUJVZWtTWWYySGZaRE1oSE5YOEZMV1RyNlozYmM4ZDZxajY2LTJGbUprdWtzek9zV0dSeEJQbA?oc=5</link>
+      <guid isPermaLink="false">e184b76836daca51</guid>
+      <pubDate>Thu, 17 Dec 2026 19:41:27 GMT</pubDate>
+      <source>Google News: New England Patriots</source>
+      <description>Patriots OC Josh McDaniels Not Spotted at Practice as QB Tommy DeVito&apos;s Workload Limited &amp;nbsp;&amp;nbsp; Sports Illustrated</description>
+    </item>
+    <item>
+      <title>Patriots HC Mike Vrabel addresses Kyle Williams healthy scratch move - Yahoo Sports [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxOMEUwcjAtUFVKWHVSb1RYdTVMNXhONFhVN0cyTVBfcUVzRXhQSHhEUDNHNUZPTjgwTzZsNjMzb1VQTXJsSTlVWEN5VUg1b1FWZTlyOUZtU1Z1UUJWcV9RZ3dGWmRLSWhhb05CWmNHbUZ0T2pSOUdvX2Itbm9OT3psR2pRZGdONWZydThrdHc1Yw?oc=5</link>
+      <guid isPermaLink="false">17128cc3c12989a0</guid>
+      <pubDate>Thu, 17 Dec 2026 19:49:32 GMT</pubDate>
+      <source>Google News: New England Patriots</source>
+      <description>Patriots HC Mike Vrabel addresses Kyle Williams healthy scratch move &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Giants Reportedly Adding Former Jets CB Jarvis Brownlee Jr. to Practice Squad - Yahoo Sports [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUppTnVPNmQ2QVZYQkh5WlB6X1ZEbFYwdnl0NlJRWGFmNUtaWTBVY1FrNDFYRUFjSHhYeFFid3R4clAxTXBpdy1lMkJxYTd4NDEwM0U4Ym5JYVR6bVFFYVMwOE1STndHTDNwNW5wdGlhVjRDcUt2czUza3FVdnRpQ3AtRW9tWVVOcG5BeHhVSVo0YlU?oc=5</link>
+      <guid isPermaLink="false">8817b8f676f3f109</guid>
+      <pubDate>Thu, 17 Dec 2026 15:56:20 GMT</pubDate>
+      <source>Google News: New York Jets</source>
+      <description>Giants Reportedly Adding Former Jets CB Jarvis Brownlee Jr. to Practice Squad &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
+    </item>
+    <item>
+      <title>Philadelphia Eagles vs. Seattle Seahawks Fantasy Football Matchup Breakdown For Week 15 - FantasyLife [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHViSlF6cldSS1JIWFYtN2FTUTVRanBwMVBHaWNqT3pseWdRVmpHQXNsS3F6bWRWNXQ0SVFraTFYY2tBd2J1dU43OEpCSHcxWFBMM3ZtYTdNX1puUGRvd1VVSlJOb0hDSVpiR2txVFhKSFRpVGVOMTVaY0ZFZjJFamV0dVBpMHZvX0lJS0cyTXlZMDJsMzBVZjByS0ktd2U1NUlaMUdwN1J5WXRmVmc?oc=5</link>
+      <guid isPermaLink="false">b2a0755b0151281a</guid>
+      <pubDate>Wed, 16 Dec 2026 08:59:00 GMT</pubDate>
+      <source>Google News: Philadelphia Eagles</source>
+      <description>Philadelphia Eagles vs. Seattle Seahawks Fantasy Football Matchup Breakdown For Week 15 &amp;nbsp;&amp;nbsp; FantasyLife Seahawks vs. Eagles Injury Report &amp;nbsp;&amp;nbsp; Philadelphia Eagles Seahawks Picks And Predictions For Week 15 vs. the Philadelphia Eagles &amp;nbsp;&amp;nbsp; Seattle Seahawks</description>
+    </item>
+    <item>
+      <title>Bucs Promote J.J. Roberts Back to Active Roster - Tampa Bay Buccaneers [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE9wX1E0cUtjeGsxOFFiV3NjMW1ZbGRBZlpFYkNVMmVMQU9UYVRrZTBnUTM3YXFoamo1Nk4wUnlhbk5nWUlOZ2tCUzBxT0taYi1NS2gxYkJoMTFWX082bzdCTmNoZkFrOUZPbXo5aGtuRHRtN1FMR0Fmbnd2TlJtU0k?oc=5</link>
+      <guid isPermaLink="false">59d572efe8d30416</guid>
+      <pubDate>Thu, 17 Dec 2026 16:19:32 GMT</pubDate>
+      <source>Google News: Tampa Bay Buccaneers</source>
+      <description>Bucs Promote J.J. Roberts Back to Active Roster &amp;nbsp;&amp;nbsp; Tampa Bay Buccaneers</description>
+    </item>
+    <item>
+      <title>Kenny Gainwell Placed on Injured Reserve - Tampa Bay Buccaneers [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMifEFVX3lxTE1yVmFKa2xpd2tDUlZRcERRVURrenRCS1IxNVZ0UFdDdHA2dGxqSkExd3NKbS1nUDQtVEFjSmdqay16SlA1OEdRVTQ1NUo3eEhkcVhaNzU5N2pKeXBFczJVSDZUTXBuaTFlTXZuV3hDeVY0UmpvT0tZaF9SVjc?oc=5</link>
+      <guid isPermaLink="false">12c9904f168e8139</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+      <source>Google News: Tampa Bay Buccaneers</source>
+      <description>Kenny Gainwell Placed on Injured Reserve &amp;nbsp;&amp;nbsp; Tampa Bay Buccaneers</description>
+    </item>
+    <item>
+      <title>Titans vs. Colts: 3 causes for concern in Week 15 - Yahoo Sports [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxOVFBBWVBuVldGSWZyYjA5MlY0eFhqM1J4d1RFdnAtdXMwLWxCX3hyUHVZQjRCUDQ1TGp0UXJUUi1QNDlfMVk0WkFvRzI1MWhxMXBnVTBkT3NxcEVydVRGNktEc0psQnM4Y29JLUhmMDZmTHMzdVB6SDR5TUE3dC1hVW5qcw?oc=5</link>
+      <guid isPermaLink="false">78a7d9dc34346a5f</guid>
+      <pubDate>Thu, 17 Dec 2026 18:34:25 GMT</pubDate>
+      <source>Google News: Tennessee Titans</source>
+      <description>Titans vs. Colts: 3 causes for concern in Week 15 &amp;nbsp;&amp;nbsp; Yahoo Sports Indianapolis Colts vs. Tennessee Titans Week 15 Preview | NFL Daily &amp;nbsp;&amp;nbsp; NFL.com Week 15 Injury Report | Titans vs Colts &amp;nbsp;&amp;nbsp; Tennessee Titans</description>
+    </item>
+    <item>
+      <title>Colts vs. Titans Week 15 Injury Report: New Name Misses Practice - roundtable.io [depth chart]</title>
+      <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVnZ3eXBTZ0tuTFpvMUFzbF9HLVl5VF9OQVlsbVFpT0dMUjd5LWRJN0t6eW5KRUhVTE85YUU5RWRwb2FkbGJteWhaRmtNclc4aV9lQktPT1ZGU21KTExMZTdoSEwwci1WeW5NU245dnJzX0pFbUU4TUNYd0I5YThvM19pcDJTRlNzOHJEcGRuX01WQjluT2lEcHJfSkFfOW9iX3o0cVNGZUFnQQ?oc=5</link>
+      <guid isPermaLink="false">d5885f8566ff6c04</guid>
+      <pubDate>Thu, 17 Dec 2026 11:01:28 GMT</pubDate>
+      <source>Google News: Tennessee Titans</source>
+      <description>Colts vs. Titans Week 15 Injury Report: New Name Misses Practice &amp;nbsp;&amp;nbsp; roundtable.io</description>
+    </item>
     <item>
       <title>Bo Nix: I think you can develop a clutch gene [Bo Nix]</title>
       <link>https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-i-think-you-can-develop-a-clutch-gene</link>
@@ -9079,534 +9607,6 @@
       <pubDate>Fri, 11 Dec 2026 22:12:24 GMT</pubDate>
       <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
       <description>Isiah Pacheco Deemed questionable for Week 14 &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
-    </item>
-    <item>
-      <title>Isiah Pacheco (back) questionable to play Sunday - FantasyPros [Isiah Pacheco]</title>
-      <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxPTHVxSU9SU0cwS01uby1rRWVJZ25VUlBmZkk0ajdmejZaN1Awb05rNHk1NjRxUlFTR3REa1l2N3VKMmw2SUdXV1I1TlBTaGx6NHQzV3VzWC1zOU5fNFNqVTlXaWxrdkFTS2NwckN6S3ljTmppTGZmMmxuQWhfbERGeXByZnVVcWxCdDNIbkFlRHYzbWcxUTdwcTRR0gGfAUFVX3lxTE9EN0VMaVU0NkZSbUF1QVIyb2dEaXdETFlSb3BzOXlUVE4wRHhKQkhCMDYzay1pVmlpNllXdy1zNlVkeG9Ud0lBMV9aUDdBSHoyYnUwa1RiN1BCWUdrWFR0ZmxBN3JGQVZ0Um9fRmFRSE1ZNjZuS3hMVUxEWWFpMUdSb2pUaFhNYlFfaGhicnQ0aGhKT1lYc2NjNDhDcExRTQ?oc=5</link>
-      <guid isPermaLink="false">e1927d3b858c8dc1</guid>
-      <pubDate>Fri, 11 Dec 2026 21:04:03 GMT</pubDate>
-      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
-      <description>Isiah Pacheco (back) questionable to play Sunday &amp;nbsp;&amp;nbsp; FantasyPros</description>
-    </item>
-    <item>
-      <title>Bengals Chase Brown does just about everything except get the recognition he deserves - stripehype.com [Chase Brown]</title>
-      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxNdnp2eEV1TV9LREwzdk8ycl9BTUE3OUZ3VDg0NThzZndtallpS05DQXhrbkdIQW11Y0drSDZ4aHE4N2xpUzRWWnJfQ0xQazBmSjJpQzQzRG56b2dtcUpONGR6NHk2cGtldDFydU9qczI1QURTSUkyQ004Sm5MaHVhaW1zQm9vdEZtY1ktN2NUVHZ6NVM3TlZvZVdXbXlBRHJrbWd1Qw?oc=5</link>
-      <guid isPermaLink="false">5210bacf2b4289f8</guid>
-      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
-      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
-      <description>Bengals Chase Brown does just about everything except get the recognition he deserves &amp;nbsp;&amp;nbsp; stripehype.com</description>
-    </item>
-    <item>
-      <title>Jonathon Brooks Week 14 Outlook for Fantasy Football (2026) - RotoBaller [Jonathon Brooks]</title>
-      <link>https://news.google.com/rss/articles/CBMitgFBVV95cUxNcmxGYjlqaUFFN21UYTNqNFNoUzVPSlBVeDZfeEx2eTVuWDJubFlIb21OSHY4eDhuU2dOVUFpQm9SVUFXNXZUYklIVjBTSFZjdlZmbHlfX3BHZ0xENlpWN0pRbzZxQlFJcDE1VjZjQktvSEJna1pnV0JhZXZlQVd1TVZleTlJT0N2ZTNIZkU4Z24xTzh1NDl1Y3BIU19wRi1mc184MEFZTmQwazBnXzJRSjU0UnRyUQ?oc=5</link>
-      <guid isPermaLink="false">16afe0b4ab93e236</guid>
-      <pubDate>Sat, 12 Dec 2026 02:26:31 GMT</pubDate>
-      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
-      <description>Jonathon Brooks Week 14 Outlook for Fantasy Football (2026) &amp;nbsp;&amp;nbsp; RotoBaller</description>
-    </item>
-    <item>
-      <title>Isiah Pacheco Injury: Deemed questionable for Week 14 - RotoWire [Isiah Pacheco]</title>
-      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxPdTJUaFlvcDZCTlJhWS1paGVHbVBCVDhmVXlCb1Z0ZnZyMG40TTVZYjU3bWliUHJXVl8yRDdWTnNQRXlhTzJObk1neHJlRDJ3cEJXbjZLNXdvWU9uOVBNekh4MFNPOFlEcnB4czRoZm5RX2RTTHdPOTJTelR3WW8zMnJYd1N6YkFDTFlZS3A1RDhSZHJlbTJrSmtqWlMweS15UlYtUDd3?oc=5</link>
-      <guid isPermaLink="false">d6f501ad8bb8ff75</guid>
-      <pubDate>Fri, 11 Dec 2026 21:43:24 GMT</pubDate>
-      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
-      <description>Isiah Pacheco Injury: Deemed questionable for Week 14 &amp;nbsp;&amp;nbsp; RotoWire</description>
-    </item>
-    <item>
-      <title>Isiah Pacheco Churns out another full practice - Fantasy Footballers Podcast [Isiah Pacheco]</title>
-      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxObmw0NFc5TmxRMmtRTkRPVVNzUmtKb0hmckczMjFzTEsyM2p2VGJEcU55M0kzT1ZFZXNTNmlnZ19POTNQVUVvOW1DbjVrUllCV2JXTzFGZFpQajFGakVoRzhtWWRqeUJQWUg5Qld6aWFrSlVnVzdxYXJnRkVxaTJKMllrWWVSby1WMkpNa040bmxYRExaMFY4UzNHSXZZQQ?oc=5</link>
-      <guid isPermaLink="false">f618287c9fca1471</guid>
-      <pubDate>Fri, 11 Dec 2026 07:20:56 GMT</pubDate>
-      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
-      <description>Isiah Pacheco Churns out another full practice &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
-    </item>
-    <item>
-      <title>Kaleb Johnson Week 14 Outlook for Fantasy Football (2026) - RotoBaller [Kaleb Johnson]</title>
-      <link>https://news.google.com/rss/articles/CBMioAFBVV95cUxQMTRxSzd5azlZZTdIeGV4VkJhV2t3dE12dTQxQURJUTQyRUdCVUNWWmJRdkJSdUtoamF3Q3lBeGo3UHo1eE9QNmlNMkRmRTdvQjZXTzFOOHFsM2ozWmFyZ2hSVXhNTWNzbXpWVlU0dEtlXzNKb0g3OXpWTE4zZ19ReVJBWW03eDlzTUpOWVhBR21zUUkzR1huNThHbFdlX0xO?oc=5</link>
-      <guid isPermaLink="false">4cabdf377d4869f9</guid>
-      <pubDate>Fri, 11 Dec 2026 22:06:32 GMT</pubDate>
-      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
-      <description>Kaleb Johnson Week 14 Outlook for Fantasy Football (2026) &amp;nbsp;&amp;nbsp; RotoBaller</description>
-    </item>
-    <item>
-      <title>Who Should I Start for Week 14? Rome Odunze, Chase Brown, Drake London, Kyren Williams, Rashee Rice, Pat Bryant, Garrett Wilson, Kyle Monangai, Emeka Egbuka, Josh Downs - RotoBaller [Chase Brown, Emeka Egbuka]</title>
-      <link>https://news.google.com/rss/articles/CBMioAJBVV95cUxQRWFma3dDVEljTk82S0NxSEV4NUtnanRmcEhTVnU2b29pSHhiSmZUenNyOGJXN1lsS01ZNzRqd0RoQkVOSkYtaXl6NVNENDY5ZkJjRXJLVm1rX1Nrei1KaHdkSmZKaTJEWWtvM0pNRmNkSVVQd2hoLWpWdk1RR29fdkVHd3EzWU03VGNBcmp4aE15cEM4T0FhamxnRDluWV9sMjhWVThRUlpqc1BrUkNidk42eHpvLVY5U1JYOXZieUoxU0ZOaFN6YnN3QnVuajNlai1iQ1BsS2Y5NW44N1V2U1REN2tueWtpdTktY2p4VGJva1NmSzhYWVd1MkZtM3JJWTFMZk1VZjdxVFlvazE4SXZYNEFEM1ZKcTU0WDJtbTY?oc=5</link>
-      <guid isPermaLink="false">70990bdef6b8bb2c</guid>
-      <pubDate>Fri, 11 Dec 2026 19:58:37 GMT</pubDate>
-      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
-      <description>Who Should I Start for Week 14? Rome Odunze, Chase Brown, Drake London, Kyren Williams, Rashee Rice, Pat Bryant, Garrett Wilson, Kyle Monangai, Emeka Egbuka, Josh Downs &amp;nbsp;&amp;nbsp; RotoBaller</description>
-    </item>
-    <item>
-      <title>Patriots&apos; TreVeyon Henderson: Potentially nearing return to action - CBS Sports [TreVeyon Henderson]</title>
-      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxPQTlzNno2MmtSVzJRMEI0UWd1cmcwWVZaYU04a0VHaG14b0dIZnMzZkZQbVdBcG9kdzBRWnptaDluMF9FRjVFZnlYXzN0b2VobzBwN1FwVGR6LXhXX3FYeFd2NGZCRk5DdlBhTGIzZVEweV9CZ1M0YWFvSnFQR25UdmQ2VmRrMm51c3dpYjVaYnF3ZnZEcmdsd3NUQlBFVGFkV0x4WWQxQlRkaEJYbEJtejV4WQ?oc=5</link>
-      <guid isPermaLink="false">134ce0a91374b574</guid>
-      <pubDate>Fri, 11 Dec 2026 00:16:09 GMT</pubDate>
-      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
-      <description>Patriots&apos; TreVeyon Henderson: Potentially nearing return to action &amp;nbsp;&amp;nbsp; CBS Sports</description>
-    </item>
-    <item>
-      <title>Lions activate Isiah Pacheco for Week 14 - The Detroit Lions Podcast [Isiah Pacheco]</title>
-      <link>https://news.google.com/rss/articles/CBMipwFBVV95cUxQQVFGc0dpUXRGbHhJYWdqRzJsZUdIMk1lbFFyVFpFVXBsQ0dCYmgwR05vczZkd2Q0VzlBSm9KR19YZ1F0Q2RzWkdfemlBVGhPX1Ntb2V1aXRXNXRZdGcwdzBzM2JQdFdnYmJKZ3NIZFhzNEVlclVhNHVjU0w1alo0c093aDNvXzlETGpoekQzamd6eDBXS2kyQl9oNTBNWUVPQ0E2dS01VQ?oc=5</link>
-      <guid isPermaLink="false">1750219537360bd2</guid>
-      <pubDate>Fri, 11 Dec 2026 11:26:05 GMT</pubDate>
-      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
-      <description>Lions activate Isiah Pacheco for Week 14 &amp;nbsp;&amp;nbsp; The Detroit Lions Podcast</description>
-    </item>
-    <item>
-      <title>Fantasy Football: Chase Brown a League Winner - 247Sports [Chase Brown]</title>
-      <link>https://news.google.com/rss/articles/CBMigAZBVV95cUxQdkhfeGRyZkVJZW1GVmpwX2ZxNXliOGJ0c0J2V3ZXV1RNUWdNU0tRcGFCUzFjS21VeWpmeHU2TjhZTEN6T1dXbDR4WEpXZHFpRDdaVmxIZE5zNGxPU1NnSVlBaFZRdGhDdzZoZGhtT1NRbjJyZGZZeFByRkJ5THVXZm94UlprRFJJbk83cGo3dXB6dkdIMkFnX0xMcXF6QTdyV0kzOXhsWktncDlkd0xNYnhkTEdjc0M4djRoQzYyb1JseG11ZWZzNDg1Mm1WMWMwTzB6N1p2VmRVTnIyaGJuTVhrN19sQkdGTzdfcDc0X0NiNnJfLW03R1FYU1dlZmtnVHFGYUtZLWctblJVTFpTMHYwLVNQek9uRlJoSlBPdmVpZTFadW5mWkdjcEJLeUItUG1tVnRYLUxoYmZuVlM5aVdkMVJzV2dKVzlUQlRsLVdhaE1DbDNsWE5xclBjSE51YnhHeFNJTUZRVHVRTmhQUTAzbUZIVGpXTC1jMXl3Ri05Qm14blV2am96NkktVVVoSlRaaktrNU1xMjN2U3J5VWxmMms1aHdCTmtlWUU3OHRiLW1taXNvRHJsUENfVkVjQ0ljWmxkbnNMRlpBLTlyVk9OTnFkS3QxVTgzQ0ZBM3dnOFg2Q2l2NEpkWTRsUkVCM2RQUXdOVDRjc0t0S1E5YUEwcnB2ZHo1dUVhWXRGeXN2NjM4eTYxSTUzNXVXS3dPdnB1OUhIUGNJSTJLZkd3bS1RQXJpMlIwX2RhVy1RQlhtY1lKSjF1dFMwbjc0ZDVua1dRcU0ta2VFMHBsNWdjWlpoRjgtX096Wk9fanRUQ1BQekF3MGUtay1OeE9hVEVPUmRzSmctYVpqekhkVzg5bFAwcHhwZG5jNnJJS3NNVkFZQUJxcHBkWlduMHAzMDgtb1Q4aFRTcFgtSTdUYTZKWFRSREdOZXNiXzROd0ZtM0pWXzdBRkR3T2NQNFNaWmxubndsRWtlc1ZwVXJEaDZCRlF6U24yLTJXSUk4Y1JuYnE?oc=5</link>
-      <guid isPermaLink="false">29c456cadf5ccb9f</guid>
-      <pubDate>Fri, 11 Dec 2026 13:40:24 GMT</pubDate>
-      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
-      <description>Fantasy Football: Chase Brown a League Winner &amp;nbsp;&amp;nbsp; 247Sports</description>
-    </item>
-    <item>
-      <title>Jonathon Brooks or Raheim Sanders: Who Should I Pick Up? Fantasy Football (2026) - RotoBaller [Jonathon Brooks]</title>
-      <link>https://news.google.com/rss/articles/CBMirwFBVV95cUxNektxR2lORTB0dVRGc0V1TmttRndCVGxGLUc0eGY0Z1pYZG5USmMtMWh2QnlaQkFSQm9zLVJNY0lJa2ZpMUxSbU9rNnpJOXF4VGF4eHZIZGhNdDIyazdnN01pSE9Sekw0Ml95Wm5OUlZHdmJEWFJ2NG11Vjd6S3NLY3lzV05iQlAtLUtTTDVBWV9nQlp6c2JvMUFzNS1wbElmalYtMnV5UDB2cTJUMEhF?oc=5</link>
-      <guid isPermaLink="false">8b4117bd26126cac</guid>
-      <pubDate>Fri, 11 Dec 2026 21:51:14 GMT</pubDate>
-      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
-      <description>Jonathon Brooks or Raheim Sanders: Who Should I Pick Up? Fantasy Football (2026) &amp;nbsp;&amp;nbsp; RotoBaller</description>
-    </item>
-    <item>
-      <title>My Cause My Cleats: Chase Brown | COMMUNITY VIDEO - Cincinnati Bengals [Chase Brown]</title>
-      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSDJ6RWp0eXhCeUFBM3JWWVJfc0EzRENsbjlIM1NrcTNVTk1vUG9fWmJvRVBqZW5QTzVyV1YzckdTT2NNbm1qaVRBMVlOQi1KWFQ5Q19tc0lUb01CUXIyVE12U0Zwb0lBRmxZVl8zeWdkeklVMnhUMzdGdHpydEdTZWlRWmJSOVFO?oc=5</link>
-      <guid isPermaLink="false">7468b4ceef198136</guid>
-      <pubDate>Fri, 27 Nov 2026 18:24:16 GMT</pubDate>
-      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
-      <description>My Cause My Cleats: Chase Brown | COMMUNITY VIDEO &amp;nbsp;&amp;nbsp; Cincinnati Bengals</description>
-    </item>
-    <item>
-      <title>Cincinnati Bengals News Before Matchup With Kansas City Chiefs Ft. Chase Brown &amp; Samaje Perine - BVM Sports [Chase Brown]</title>
-      <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLVpWdlJkVDRYNi1XRjFDZVBxVkNzMlJJQ2x5WHlyVGZzN3Z0STFaQkdUQi0xLVJnbnBBNHJpVjB5cFE4VzJTcExmVGhkblhVTzlTaExuS0dRdkI3N05OQzR0dG5NN2FLbTFhWHQ2bk5kcjE4Yy1WVE01SFpzUHNvck5UcXpFLUtCRGdoOXUzOGxxZXFrMnY4c1lnbWVjdURXT2xRRVQ5WjBrU1hjYUt2S0ZZVVM0X1ZUaExBVE9xZTBPMnM?oc=5</link>
-      <guid isPermaLink="false">e47415e47014446d</guid>
-      <pubDate>Wed, 09 Dec 2026 16:19:09 GMT</pubDate>
-      <source>Google News: Brown, Pacheco, Brooks, Johnson, Henderson</source>
-      <description>Cincinnati Bengals News Before Matchup With Kansas City Chiefs Ft. Chase Brown &amp; Samaje Perine &amp;nbsp;&amp;nbsp; BVM Sports</description>
-    </item>
-    <item>
-      <title>Why Mike Clay sees Emeka Egbuka as a solid flex option in Week 14 - ESPN [Emeka Egbuka]</title>
-      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxQM3JIVWZ6YUctb2V1LWIzS1J4d3FMeG9vbjE0bHpJX2h6czJjSnhvSnVJWEZfRXFHZUN5VUFPT3daTEFMRDI5N1BBWXdDZ1N4NmlyV28yOE1GMUEzS0tNZUFMSHlvSUZreF9memdRU0Y5eG5Fd3hrLUI3ZnNDVnpJczBFSDl0U0NZUy0yM0t6bWRsNkdsejhkWlgyNnh4aVRKcTFyTjlR?oc=5</link>
-      <guid isPermaLink="false">187deb4465305b57</guid>
-      <pubDate>Fri, 11 Dec 2026 16:07:36 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Why Mike Clay sees Emeka Egbuka as a solid flex option in Week 14 &amp;nbsp;&amp;nbsp; ESPN</description>
-    </item>
-    <item>
-      <title>Can Emeka Egbuka get going against Baltimore? - Yahoo Sports [Emeka Egbuka]</title>
-      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxQM1huX2JyanBueWxiVm5HSDJ1UEVlbjRSbXBEYXdQejk4RkRGSTMzeGZKOGZqNlFOWG4wVlpXLXc5QlRJNE9JdWNoT25XMGI3bzlIV1V6S0FacHVad1N4VkxwQmU4Y1pyeWtFeEFEUUdHNWVGdHFyaTE3aFliX3NJSmZhQnl1X0t5bElOenROUlFJQnI4?oc=5</link>
-      <guid isPermaLink="false">4216968207bca79a</guid>
-      <pubDate>Fri, 11 Dec 2026 22:33:58 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Can Emeka Egbuka get going against Baltimore? &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Kayshon Boutte Out another week - Fantasy Footballers Podcast [Kayshon Boutte]</title>
-      <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxNZndwcmRKNzF5ZHdibkZpMXlKUEFxY182S3FqS05LNzB5QXlZRmQ3TW1BdVh1emFGMllhYXk5cjRlVjltUEYwYWtzQmExeVFjS2h5NnhOanFFVFZ1b3dIdnd0TWJsYmlFMkRYN3BGaXZkQnIxQTdpcmFrNEpUUWhYUHF5ZXdvSWozS2c?oc=5</link>
-      <guid isPermaLink="false">13d2d3ee4cd4ae4f</guid>
-      <pubDate>Fri, 11 Dec 2026 21:45:47 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Kayshon Boutte Out another week &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
-    </item>
-    <item>
-      <title>Texans&apos; Kayshon Boutte: Out another week - CBS Sports [Kayshon Boutte]</title>
-      <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNekViOHB4TWZCOWhibmpuMmpTZGlEVlM5VzdmMFJBLTJGS2Rtcm9kdHVTdVVmNnJ5TnF5ZmQweFBUVWlWa1c1UzhlSkpsa3dIYWFvTjhudEktMy1CNFVqMWNsQnBBY25ocTZHa2lrQk0wLU5SRVVCOVlXYV9DVnUzNHpDa3ByTnppU2ZxeHdfT1o?oc=5</link>
-      <guid isPermaLink="false">85c767b6c4aa700c</guid>
-      <pubDate>Fri, 11 Dec 2026 21:18:07 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Texans&apos; Kayshon Boutte: Out another week &amp;nbsp;&amp;nbsp; CBS Sports</description>
-    </item>
-    <item>
-      <title>Tank Dell Questionable, Kayshon Boutte Out For Week 14 - Draft Sharks [Kayshon Boutte]</title>
-      <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEp1R2dKaGdRYkNTMmZzUE11NE5UdnFZeXphTjJISktWOGJGSDdLaW81QnRRTjNTNU9fdV9mc25aQjBnV0FyUUxxODlaWWZabHc2Tm41RnpSTFlRbFFqY0l1bEZmaXJNRDh0VG5uX01OX2ZWdl85elNXYWZFcWdCWWl4QkswMmtVRXdkMGNGZE95Zm9hQkc4S3p4bmN4S05XR3NmNWRNYzdMdE1UQlE?oc=5</link>
-      <guid isPermaLink="false">75cc62204fcd9677</guid>
-      <pubDate>Fri, 11 Dec 2026 21:24:13 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Tank Dell Questionable, Kayshon Boutte Out For Week 14 &amp;nbsp;&amp;nbsp; Draft Sharks</description>
-    </item>
-    <item>
-      <title>Kayshon Boutte (hip) won’t play against Commanders - NBC Sports [Kayshon Boutte]</title>
-      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxQSUpkczhrUkY3QTVBR0Q5d2tRRGdlckRIcEVpOG1qcGt2dG5uTkE0N3Jpb09hakd4SU9UTzgzZFpIeDhMdDJrM1pTaG1LZGQxM1ZpM2dIN25oR2NjQ1RUNUhoYTlyWE03OGFOU3NmaGljaWJkcTFJZ3FKYmdIMWJjeGp4QVdWTTJ3Q0Y1ZTFlZThZV1dGY2V4Z0VvVkJ4VGlKSTBFY2FNSXlUVF9QRG9VcGp2VQ?oc=5</link>
-      <guid isPermaLink="false">02d93f5fdec2d050</guid>
-      <pubDate>Fri, 11 Dec 2026 17:56:17 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Kayshon Boutte (hip) won’t play against Commanders &amp;nbsp;&amp;nbsp; NBC Sports</description>
-    </item>
-    <item>
-      <title>Performance Preview: Week 14 Standout – Rueben Bain Jr., Emeka Egbuka or Tykee Smith? - Tampa Bay Buccaneers [Emeka Egbuka]</title>
-      <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUnJxelQ3a3V2TG02cVh3WjI3ajl3Nk5RbGZqTlZqaW1TZi1lVzFmOFIxMFFiZUVSZm5fUWZFTXpFVVdwZlBMWHp3WGg1aFNMMGFuQnlrSnBBUVRSZHBYOXowUi1RWU5lNGtqQUVzdWpNTGZnNzFkbkNFdkh4ZERsUy0xN2lrQUhnN25LbEdCQTVIOG81LVJWWmhnQ0NSelozSG43azRTQkE?oc=5</link>
-      <guid isPermaLink="false">a61afb498c5ee310</guid>
-      <pubDate>Fri, 11 Dec 2026 16:10:30 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Performance Preview: Week 14 Standout – Rueben Bain Jr., Emeka Egbuka or Tykee Smith? &amp;nbsp;&amp;nbsp; Tampa Bay Buccaneers</description>
-    </item>
-    <item>
-      <title>Emeka Egbuka Week 14 Preview vs. the Ravens - 95.7 WDAE [Emeka Egbuka]</title>
-      <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxQcDdTMEZLZFpzaEU5UXRCSDZTUUJ1TTNjbTdaNU11Y2NoUlhZTEltVzNGOFVuWXNEWjVfTnhndVdSeFkwQXR5LXlvTm1ZVlUzVTFXMndEclhLbjdjcEtoc3pmQnVnWV9abFFJVk5EdjRqU3VObXpWNTZZS2JCeUNzT1lGUjBCbl9CYUdfYTF1ejA1YkU?oc=5</link>
-      <guid isPermaLink="false">db3e393ae021d5c9</guid>
-      <pubDate>Fri, 11 Dec 2026 20:26:24 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Emeka Egbuka Week 14 Preview vs. the Ravens &amp;nbsp;&amp;nbsp; 95.7 WDAE</description>
-    </item>
-    <item>
-      <title>AFC Notes: A.J. Brown, Easton Mascarenas-Arnold, Bengals, Browns, Patriots - NFLTradeRumors.co [A.J. Brown]</title>
-      <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxNWjZ5eU5scm9iOTdkaTNDc2l4T0lEcHNFQThMTlpJU3ZtUnBEUGtjZlpOZjNQOE9YclZfdEp0c3UtblVoYmdKdGRXX0hpVmRNc3NFZ0VNZGJKcUZubDFBMWpVSXFWNmIwdS04QTVfSUNCdzRBLTZGM1hXQkUtWG1Xb19pc0FoQWt5bGRlQmM1VG11WUx5ZUZ3YlRWMA?oc=5</link>
-      <guid isPermaLink="false">7a923edb34e41c12</guid>
-      <pubDate>Fri, 11 Dec 2026 23:00:24 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>AFC Notes: A.J. Brown, Easton Mascarenas-Arnold, Bengals, Browns, Patriots &amp;nbsp;&amp;nbsp; NFLTradeRumors.co</description>
-    </item>
-    <item>
-      <title>Texans | WR Kayshon Boutte ruled out for Week 14 - Fantasy Guru [Kayshon Boutte]</title>
-      <link>https://news.google.com/rss/articles/CBMiggFBVV95cUxQeUlwT0ZnWUpqMjd1cnB1ZTc3SXZTS3pFcDRZZUlGV3RVNGt2SHR0VkcyUXRxSVE0Nm5hVUxEUWg2eklDR1FSS1hrbEdWVXpxaWctdVdvUENkRUhWWGtJc3FXNTNGQlFaR04ySmY1ZkxXZGR1WWFEZENFY2VCeWVZeDNn?oc=5</link>
-      <guid isPermaLink="false">a1a8993b1f02be02</guid>
-      <pubDate>Sat, 12 Dec 2026 03:35:56 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Texans | WR Kayshon Boutte ruled out for Week 14 &amp;nbsp;&amp;nbsp; Fantasy Guru</description>
-    </item>
-    <item>
-      <title>Antonio Williams will not be available for Week 14 - AOL.com [Antonio Williams]</title>
-      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxPSnczSFFvLVM4M1l1SUJqMTZaOXpxOXNtbjhkTVVFeTRuQXVmeTEzNFk3akVwQ3phbnJ1dWYxX3k1MU9kelBiNVRvNVFadE5JVjdsNmY5Xzd3X0RocXF2bTJwSllMR1FMMG9FUExPQ2ZwcFBsVHcxTDBWVEktZmZUSmNFd0JiZw?oc=5</link>
-      <guid isPermaLink="false">b390c8fb96c2e93c</guid>
-      <pubDate>Fri, 11 Dec 2026 23:39:51 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Antonio Williams will not be available for Week 14 &amp;nbsp;&amp;nbsp; AOL.com</description>
-    </item>
-    <item>
-      <title>Emeka Egbuka and Ted Hurst becoming the future of Bucs&apos; passing game - Buccaneers Wire [Emeka Egbuka]</title>
-      <link>https://news.google.com/rss/articles/CBMizgFBVV95cUxOMFFPS0RSbGNzbzY3aVVoS2piRy1IcExqaE1nSWo0TnA0Nm5uRUpjZFZ5WE1sejVhN21LcmFQSmlDV2ljOFNjZ0lwcURkdXQwSVlzU3BWMDE2STRxeW9kVVlzMHdaSi00UVFDdWZzeFJ0dGpKaXJQWmptWHdkVkMxMmlaWExiRjltQ2c3ZXVURDdXS3g2bEx5bUlJUFZTdmlIc1BmTzdHc0s4ZWlwQWoyV0FPUGtocmNiNVNqWm51RGhUc2MtaV9mT2I3a1Rtdw?oc=5</link>
-      <guid isPermaLink="false">819430d1ba18783f</guid>
-      <pubDate>Fri, 11 Dec 2026 17:15:00 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Emeka Egbuka and Ted Hurst becoming the future of Bucs&apos; passing game &amp;nbsp;&amp;nbsp; Buccaneers Wire</description>
-    </item>
-    <item>
-      <title>Bucs OC Reveals Telling Data on Emeka Egbuka’s Health - Yahoo Sports [Emeka Egbuka]</title>
-      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxQendwYWZNeFFFck9yck9ka2pWM1NqaHVjUkUzZ29UZEROcXctVVZVV0JHZTJKa29jOE54clNnMXdHMU9XT21TQ0w3bkFWSDRES3F5MXAtSzRqV2ptQ2p0cTBYYlNnNUNjR0EyZ0pGdGNkWmMtcDV6OURhYVQtaGcwV3FHSFNtT0Ns?oc=5</link>
-      <guid isPermaLink="false">c9c8330577ceb5bf</guid>
-      <pubDate>Fri, 11 Dec 2026 19:27:43 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Bucs OC Reveals Telling Data on Emeka Egbuka’s Health &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Kayshon Boutte remains sidelined Wednesday - Yahoo Sports [Kayshon Boutte]</title>
-      <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxORXNONzB2bm9jLWoxbGhzclVubHI5b3N6a1dBSDFLRzFjcGlPV1EzeVh3QmEzczdtTHhiN2UxM0hYMUV0UWItMDVYbWEydk5ka3BiSjlGRWQ3cjVicW1JU2FGNDdSR2l5NUdWd3BuQ3EzTEFlbDB0dUZqVWhfOVFfWTFzWmh6WmRMOWlwLUtkYV9uLTk3SnFqNFo4cw?oc=5</link>
-      <guid isPermaLink="false">6bbb3bbaadeafd46</guid>
-      <pubDate>Wed, 09 Dec 2026 23:14:03 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Kayshon Boutte remains sidelined Wednesday &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>AFC Notes: Boye Mafe, Easton Mascarenas-Arnold, A.J. Brown - BVM Sports [A.J. Brown]</title>
-      <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxQNmtHQWc1OU1qLUt1MEZkanFSSDNRaW82a1BGVC0wTGpNX2RvZkU4TjF0MkdWOUd3RFR3WG9lcl9obzRQRElTNU5QRE1Eek1ULTJ3N2NoT21IV091cUFPRVB4Y2NKMG5qTU1ENW4zckM4Q25HZnozUUdrNnRuMWN1bW5lck1FaFQtczBBdlZaWlVqdw?oc=5</link>
-      <guid isPermaLink="false">b21ad1c593bf4d13</guid>
-      <pubDate>Fri, 11 Dec 2026 23:26:34 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>AFC Notes: Boye Mafe, Easton Mascarenas-Arnold, A.J. Brown &amp;nbsp;&amp;nbsp; BVM Sports</description>
-    </item>
-    <item>
-      <title>A.J. Brown Stats 2026: Advanced Stats &amp; Game Log - A to Z Sports [A.J. Brown]</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wZU0zU3c4bW1TcEt4a01MaV9qVVRsZXZHUEg0MFZLMVd6TUdLclZfSndEQ2h2Z201WndUMWNYTW9qNXJUd2lJVkhjVXJDMVlaQ2ZueTFqQzJsaDhOQVhF?oc=5</link>
-      <guid isPermaLink="false">a335b903bf7f6814</guid>
-      <pubDate>Fri, 11 Dec 2026 17:29:00 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>A.J. Brown Stats 2026: Advanced Stats &amp; Game Log &amp;nbsp;&amp;nbsp; A to Z Sports</description>
-    </item>
-    <item>
-      <title>Emeka Egbuka’s Health Boosts Buccaneers’ Offense Ahead of Ravens Game - BVM Sports [Emeka Egbuka]</title>
-      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxPVHZwbUQ4RmpObE1NeVo5U2NrQjN6NFhoN3BGT0d6c29iSTY3a0Q3MW9CNkNDRjNnZmNmZUVpdW92S21ibnBzR0ZHbDIwbTJudlVOR2I0ZXRhS1NzNHlIbWpTSDVmNmJiMUc3azg5MXRyWFhiYmczT0d0Q3AzTExvMFliaFR5YU5tOURXOGpENXJDeGUyMENUYjRZOWEwbTl5ejBJ?oc=5</link>
-      <guid isPermaLink="false">d3d9c159f8c85794</guid>
-      <pubDate>Fri, 11 Dec 2026 20:22:53 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Emeka Egbuka’s Health Boosts Buccaneers’ Offense Ahead of Ravens Game &amp;nbsp;&amp;nbsp; BVM Sports</description>
-    </item>
-    <item>
-      <title>Emeka Egbuka Week 14 Outlook for Fantasy Football (2026) - RotoBaller [Emeka Egbuka]</title>
-      <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxOTTI2Z2hLdGFzMmZTaHBLaUpEV3BrUjJDVno5R3F4TDc3OE9jNmJBVG5IcFBPNTlsZVhlYlV2a3BZRTktVXJFNXd2aGFFQWRRWS1xZVNIX0tyMzJmUDNnOC1vUFI1OWlacXJJN3BKT1RfbEsyZTc2dnZzRUJFUTJRR0lEYUJydVlSbUtxbzFlZWJNUQ?oc=5</link>
-      <guid isPermaLink="false">4260f8173d42730f</guid>
-      <pubDate>Fri, 11 Dec 2026 20:25:14 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Emeka Egbuka Week 14 Outlook for Fantasy Football (2026) &amp;nbsp;&amp;nbsp; RotoBaller</description>
-    </item>
-    <item>
-      <title>Kayshon Boutte will miss Week 14 - Yahoo [Kayshon Boutte]</title>
-      <link>https://news.google.com/rss/articles/CBMigAFBVV95cUxOQWFOX2tZU0x1Y2lpNzR6cXlVOWNGelBmUFltZ2tnYTZ2dWRzNnFEemJNNjhzeFdzM21jczhrY0FhZWdHUWVWbWo1WUE2Q3hKR1d2ZUhnNmpQMHc5U2hfT2gxVzZldWZFMGVTbGRJMHpZdHlwWXRGYlkycGNWQWFNUA?oc=5</link>
-      <guid isPermaLink="false">d0fc4a29d4345957</guid>
-      <pubDate>Fri, 11 Dec 2026 21:58:24 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Kayshon Boutte will miss Week 14 &amp;nbsp;&amp;nbsp; Yahoo</description>
-    </item>
-    <item>
-      <title>Emeka Egbuka or Kaytron Allen: Who Should I Start in Week 14? Fantasy Football - RotoBaller [Emeka Egbuka]</title>
-      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxNSERHaXVDMGtNbDUzS2NTQWJBd2JMTElhS3RxSVBSZDhueWxTYTQxZUN5TE9oWkFTMUF6bDlHWXNYNmg1QmlpaXhQX3hBcUZieFhfNnpiY1FsNVA1MURTWnhiQTVIR25FSWlTcWJIekJ4Q3BuTnRETzdEUWNBbnFRMG5BWlJGbWlJWW9XejhmQ25mZll5R0xkRVVwaW1YSWp0SHdLOGczd2RkOWVCcUszVEhWRQ?oc=5</link>
-      <guid isPermaLink="false">4259557312348978</guid>
-      <pubDate>Fri, 11 Dec 2026 21:29:28 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Emeka Egbuka or Kaytron Allen: Who Should I Start in Week 14? Fantasy Football &amp;nbsp;&amp;nbsp; RotoBaller</description>
-    </item>
-    <item>
-      <title>Kayshon Boutte (hip) sidelined for Week 12 - NBC Sports [Kayshon Boutte]</title>
-      <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXZJdmxkRjA0MHBhdE1MNTNGdXpDOHZwamJlaHNOYTl2djFVTjA1LWMwQ0NsTWFTcXJzSXdiOFNoOG5XV0tRd1hnZkFlbUpPM2tfM2lVdElBVWJITW92ekI5ZVZubHc4eUREaDM2SXlvLTllM1FaelpOa0ZCbDEwM1A3T2hsUmRmbnVKa0Z2T3o4ZDJ5MkYyYXZPMS1LbXVNS09HTmhIM0Zmdw?oc=5</link>
-      <guid isPermaLink="false">1517b14426b86054</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Kayshon Boutte (hip) sidelined for Week 12 &amp;nbsp;&amp;nbsp; NBC Sports</description>
-    </item>
-    <item>
-      <title>Antonio Williams or Max Hurleman: Who Should I Start in Week 14? Fantasy Football - RotoBaller [Antonio Williams]</title>
-      <link>https://news.google.com/rss/articles/CBMitwFBVV95cUxOR3ZXcTU3RV8xTkNMUHU5dGJlQVg1LThGUTl1NGVWQXRWa01uSWRuNkgwTmYxenBreTI5bnpEOVB0SG1Ta2dOd1VXMnViMGx0TE1XQWluR1JGRDFVUm5yaXM4LS1IZmNOc2d2UjVPclRlQVpLQkZlbml3MGpmZE1pVmo0cHBpTHJ1N05tNmNIX2tKSGJOaWRMV1IxOVhHOW5tdXhIdzNEdFhoX3FpMzd0Z0g3WW5XTTQ?oc=5</link>
-      <guid isPermaLink="false">6965908222c69971</guid>
-      <pubDate>Fri, 11 Dec 2026 16:07:38 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Antonio Williams or Max Hurleman: Who Should I Start in Week 14? Fantasy Football &amp;nbsp;&amp;nbsp; RotoBaller</description>
-    </item>
-    <item>
-      <title>Week 12 Antonio Williams Fantasy Start or Sit 2026 - Yahoo Sports [Antonio Williams]</title>
-      <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxOV1FWSklaUEFLa2RCU1JlV1UwemJvdkhTSHA3a1ZvWlN6LWJLa1ZwamNYVWtNSi1QejhCSEJkdEY5NG5TaDhnTHhEem1hNE1ZTnB6OHFjSURjRHEzSTFwTzljM05odDFKQ01wM01BSmtTeUo3WU44NXFrQ29RM0dNN1ZDMXZQUm9ERWR6Z0w4SGc?oc=5</link>
-      <guid isPermaLink="false">9c6ce871b886c4c4</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 GMT</pubDate>
-      <source>Google News: Spears, Brown, Williams, Egbuka, Boutte</source>
-      <description>Week 12 Antonio Williams Fantasy Start or Sit 2026 &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Matthew Golden (ankle) cleared to face Bills - NBC Sports [Matthew Golden]</title>
-      <link>https://news.google.com/rss/articles/CBMirAFBVV95cUxQZTVzNThhaEhyTkhnV2Ryc3gtRkhFNzhpdmwtc3R2MFpfUHI3Z0tkbHA2cTlZZHRQOGNOcTBCcjNFaC04OHVWTG1TdzNTejJZYU9iTElYYnBkTGV1SDFKcWlpMTJXZkw1QVR1U3J5QWRxRWU1WkF2c2tWbmNzdzl3UXJ6WkRnYTY5RkhUS2FLall3VkZhMnNuQTI4NlpCaVZGUW1Mbm5FMGF5c0h6?oc=5</link>
-      <guid isPermaLink="false">b0f821812b76bf42</guid>
-      <pubDate>Sat, 12 Dec 2026 00:23:57 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Matthew Golden (ankle) cleared to face Bills &amp;nbsp;&amp;nbsp; NBC Sports</description>
-    </item>
-    <item>
-      <title>Matthew Golden Avoids injury tag Sunday - Fantasy Footballers Podcast [Matthew Golden]</title>
-      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxOSzZnSTVBWWRIU3lWQ0JyQUNWNF9uNTFzM25XVmFEeDhReWdaRGp6ZHJsTjNUNEVSUXpJNjBmMVg1OWRlZmhzTS1LSzdxX3dHLWhmckRaLWhPeUlUUFZ2NjVfZmRjaWpnSFh5S1NLejZOR2FaUzJ4Mm41U1YtWDNiTzNubHdEY1A0RWl0ZzlENWR0M09G?oc=5</link>
-      <guid isPermaLink="false">82649148213b6dca</guid>
-      <pubDate>Fri, 11 Dec 2026 23:24:09 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Matthew Golden Avoids injury tag Sunday &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
-    </item>
-    <item>
-      <title>Packers&apos; Matthew Golden: Avoids injury tag Sunday - CBS Sports [Matthew Golden]</title>
-      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjdlVUx0dV9oNkJuaEZRZHpGTS0wN2RiR2JYUkk4YmlLdkxGLWhieVF6Z245NUNIYTRlTmk4Tkl0VzkyU2lKZF9JdldIalNDTFNKMFlXbVVQWDFWdDVsbldYVDhkSUlGXzEtZHpUV3J1RmdLUnI4VnowbW1XRjVjV2tvLXhXZEJDU01TWVFqd2lteDhROU9YYW1WaDY?oc=5</link>
-      <guid isPermaLink="false">775ff4acb471019e</guid>
-      <pubDate>Fri, 11 Dec 2026 20:50:00 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Packers&apos; Matthew Golden: Avoids injury tag Sunday &amp;nbsp;&amp;nbsp; CBS Sports</description>
-    </item>
-    <item>
-      <title>Matthew Golden (ankle) off injury report for Sunday - FantasyPros [Matthew Golden]</title>
-      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxPczVFd2w0WjBHYVJQbDZVNUpURzZpbkNGMTRSYXVvb2tLdGVGME41WFd3X0ttUHJkWXNKZmlCMlFhd0U4WVdBY19OWllMOEdhLUQ4WHIwV3dUUDRvdnhBalYzY2RnUGkwR3oxZGhhN1FSRkxTZUVtS2RuM1QzWjgySmY0S1pZMmFPSzJwR1hkck9YVnJnb3RUTdIBngFBVV95cUxQLVZNY25zTDFKQkIzSmxmT0xGenMtbHdTX0RJM2h3cHJwbVZLdklZeXVkZ0dCRWcyWGVhLW5pdjhaRk5xV29OdmVkODROa3RkZUFkdEVyZ1JlYlZqMDdGY0lQYWR1dmFNcUxiX3FzRWd1RVdLOU45T0lpZ0FFQ3UtbjluRTIzaVZXSWoxVnJhLTktN2o3TVBmd1lMakdoQQ?oc=5</link>
-      <guid isPermaLink="false">bd649bc67cc0e975</guid>
-      <pubDate>Fri, 11 Dec 2026 22:07:49 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Matthew Golden (ankle) off injury report for Sunday &amp;nbsp;&amp;nbsp; FantasyPros</description>
-    </item>
-    <item>
-      <title>Packers | Matthew Golden has no game status, will play against Bills - Fantasy Guru [Matthew Golden]</title>
-      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxNRHF0OVhqUHU3Vm9ad1FiajQ5NkVSNVJ6SGlVc2VqSE13N2lnNGg2MjJFNlF6UFFhaWxwTjlDUW9mV0NXNmR0UnNxSnJzVEVRZWF2dTZUQmRCR3p3SVI3dDJvdHpGbWdtUFB5RjZQNkljV2lsUXlBckRxRkxiNk5xckNZMHFlZVBiY2NTMUR4ZTVDQmFpN0gxSA?oc=5</link>
-      <guid isPermaLink="false">16f6d19b28c6656d</guid>
-      <pubDate>Fri, 11 Dec 2026 21:16:22 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Packers | Matthew Golden has no game status, will play against Bills &amp;nbsp;&amp;nbsp; Fantasy Guru</description>
-    </item>
-    <item>
-      <title>Matthew Golden on track to play in Week 14 - AOL.com [Matthew Golden]</title>
-      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTFAwai1HT1k2aW05NlFVazQ2eDljeDlDTzRUX0hXVUpoSmw5ZERpWms3RWJDdWNHUmNOTVlnSVJva1hhVDhwZVA4bnR2QnVhUGx4STBKbU1NUlFFV3RFcmliVWM5MS10VkZTbkVhcFJEem00SHBicXZaaV94TUlSQWM?oc=5</link>
-      <guid isPermaLink="false">f611ec1fdc341623</guid>
-      <pubDate>Sat, 12 Dec 2026 00:32:00 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Matthew Golden on track to play in Week 14 &amp;nbsp;&amp;nbsp; AOL.com</description>
-    </item>
-    <item>
-      <title>Makai Lemon Week 14 Outlook for Fantasy Football (2026) - RotoBaller [Makai Lemon]</title>
-      <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxPRnB2aUF5MG5Sc0E5TVB5T005aF9qOHEtdFdYdzVWYTkyWGRmQUs3SnNRUmg2STlyREJrZ200MXlrUDdqRVRVcGJiZUZvdktlSURWbUc4Mng3cDNTQUhyLXk2V3FJZktZbDdIZk41U1Z4ejBDeGRneG96ZXhFWTRVOXA4SXdJUHVDUldvQzZEUVItLWZadTNvZzlB?oc=5</link>
-      <guid isPermaLink="false">0659b981117c7e39</guid>
-      <pubDate>Fri, 11 Dec 2026 22:31:59 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Makai Lemon Week 14 Outlook for Fantasy Football (2026) &amp;nbsp;&amp;nbsp; RotoBaller</description>
-    </item>
-    <item>
-      <title>Christian Watson, Matthew Golden will play Week 14 - NBC Sports [Matthew Golden]</title>
-      <link>https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnR2X3o4emlWVVk5VEUzdWc1NnVpSUFuYkVTVmc4TDZVWnBSTndDckNqNHpoRWZFUWE5SjdkVEVnWlJTWFR3LWVfSWdsZHdpSXhwRC1sNkpuRnFDRVhGM2FDd1ZNSFp2dEs5cG1ILXZsZDcyRDRvMi10OWZhWnE3V0ZUSndONmJ1NzVrbEY3T1d4RWRmVHJRU1Y5eVNvZDAya1N1dW5YaE9iektBTUtNVXlQVWRuZw?oc=5</link>
-      <guid isPermaLink="false">d33e148c2546eaa6</guid>
-      <pubDate>Fri, 11 Dec 2026 23:13:04 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Christian Watson, Matthew Golden will play Week 14 &amp;nbsp;&amp;nbsp; NBC Sports</description>
-    </item>
-    <item>
-      <title>Matthew Golden Week 14 Outlook for Fantasy Football (2026) - RotoBaller [Matthew Golden]</title>
-      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxOUVFZandENGFSRXVXVDFMdHlmaHUzR1ZveDJydV9tWDkzVzhRZWhGSnRzbjBURTAtS3FOS25pY283UjU3ejFmcDVyY0N5c0JsSy1QYVRCbjJLVlR3VHpmZWVQTmVybE00V1I0MS1SMGhaaVo2WE10UXpIZDVwWkkwWE9VX2pZNWVidVRITWs4RVp0WGF1?oc=5</link>
-      <guid isPermaLink="false">41de16516825a087</guid>
-      <pubDate>Fri, 11 Dec 2026 21:45:23 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Matthew Golden Week 14 Outlook for Fantasy Football (2026) &amp;nbsp;&amp;nbsp; RotoBaller</description>
-    </item>
-    <item>
-      <title>Week 14 Best and Worst WR, TE Matchups: Ladd McConkey, Jameson Williams have good outlooks - NBC Sports [Ladd McConkey]</title>
-      <link>https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRHREWExETnBpMmFLbXlHNDhvei1JR2NxcU9tazNmVUU5N3MtaGhGR3BoVG9uMk1JaGRONTlhVWR2NHNTN2cxY3p1MlI3UllVUHhiQUQySGdMZFFUazRDYWE0VlFIVlU5Tkp6MW91MUNmRjF0OW02VVNfZDNqSmpmZUlLcjNkbUptZHd0aDUyUHFDcm5sTW1ZdnNlNEp0UDVaVnhSN1FwdTdEUWE1VTViNGdKRElpbzhtMkFUT1dtanNxTHlIc24xMl84MGJYR1Bs?oc=5</link>
-      <guid isPermaLink="false">9619e604ddf536be</guid>
-      <pubDate>Fri, 11 Dec 2026 14:35:32 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Week 14 Best and Worst WR, TE Matchups: Ladd McConkey, Jameson Williams have good outlooks &amp;nbsp;&amp;nbsp; NBC Sports</description>
-    </item>
-    <item>
-      <title>Makai Lemon set to play despite late addition to list - Yahoo [Makai Lemon]</title>
-      <link>https://news.google.com/rss/articles/CBMiggFBVV95cUxQZVV1NkdSRUZKS2hhVmM3Nm5oZXpJaUw5RVpvbWJyQXJ0eEdYTnhBWmtFSVNQcVRaYmxYdC1nVEZUdDRyNkhTNk5UcjhRanI5NDhGWml3em9yTEg3dC1VT01pV3dqQTVpdmNsSlpyM01MSkNjcEpFVUFDcGRlY25QRE93?oc=5</link>
-      <guid isPermaLink="false">1829547cfe1918db</guid>
-      <pubDate>Fri, 11 Dec 2026 23:05:43 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Makai Lemon set to play despite late addition to list &amp;nbsp;&amp;nbsp; Yahoo</description>
-    </item>
-    <item>
-      <title>Who Should I Start for Week 14? Ladd McConkey, Derrick Henry, Jalen Coker, DJ Moore, Travis Etienne Jr., Tetairoa McMillan, Breece Hall, Luther Burden III, Jakobi Meyers, Malik Nabers - RotoBaller [Ladd McConkey]</title>
-      <link>https://news.google.com/rss/articles/CBMiswJBVV95cUxON3d3VGNIak5jQUtFV3o3UVlIdG00S1hpWi1nLS1lNVhIWG9Cc0ZlV2RHQjZPdUhidVkxaFNZc3Q5akJQN2FWekdLd01jSlU2RUJFVlNOdlMzRU9JYjBQbHZESzc0S0xPdkJUZUZKR0laWWhEQ3phTE5XVDgtQkNKX19nTlJ4SU1Uc2RxY19ZTWRSeF8xYWRhdkw2UGw0ZTZTcGhoZ09seFdiTHZ1al8xMHhHbzdaM0F3V0ZndEJwTDI4emE5Y1BsREZQQkVkVVE3ODBYTUVLdUdZNjJiYVREdi0xa25lUGcyWFBmdVI4SFVSQTlUNzRndWVXazhmbDRhVXhjc0R2YkpuNTBDUHIzdFUtWlEtZ3ViMEM5Nnpoc1hvR2RIOV94ODA3NkxYLWZGcFZJ?oc=5</link>
-      <guid isPermaLink="false">ef8a8e2b0ab2eb00</guid>
-      <pubDate>Fri, 11 Dec 2026 19:56:57 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Who Should I Start for Week 14? Ladd McConkey, Derrick Henry, Jalen Coker, DJ Moore, Travis Etienne Jr., Tetairoa McMillan, Breece Hall, Luther Burden III, Jakobi Meyers, Malik Nabers &amp;nbsp;&amp;nbsp; RotoBaller</description>
-    </item>
-    <item>
-      <title>Matthew Golden and every WR the Bills could&apos;ve drafted since Stefon Diggs&apos; exit - Sporting News [Matthew Golden]</title>
-      <link>https://news.google.com/rss/articles/CBMitwFBVV95cUxQbl9rcmJvaGY1LVdKYVpLTHVZVU1QUk1VeENFTmdmQU81NjMwNkRySno4VnQwNy1objNIcGF0REotanNGbmxLbjdVM21MUl9CUldFRkdVel9sODJYbVEweEVUZ0xjaHVhOXpyZ2JzWEM0dkprX1Y4WTF0X19KVG9xZVFHNEViWFJTYXFhRGx1ZmRIR0E3WXhYUTNYQWNfY0ZPNW5QQkpEaU1CUGxhMERtVFJXVjI3R00?oc=5</link>
-      <guid isPermaLink="false">942f808ef3fd84e6</guid>
-      <pubDate>Fri, 11 Dec 2026 21:39:01 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Matthew Golden and every WR the Bills could&apos;ve drafted since Stefon Diggs&apos; exit &amp;nbsp;&amp;nbsp; Sporting News</description>
-    </item>
-    <item>
-      <title>Matthew Golden News: Avoids injury tag Sunday - RotoWire [Matthew Golden]</title>
-      <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxPdjlrb2tiOXpkT1ZHWmZUWjdxNk04cUZ5Z0Nzb0ZRWTNvRW15SHA0cFExcWdaVWYxOFNHeHEyN0puS080X3pBdmw5RGFEZFYwR3I1MGRLY3IyMldKRWhQRFNBa0F4ZmttMW9LRzZkTnAtc3Y5LXk2NkNyNDdQbVpubXRZUV9HWDd3Q2ZzamswNWlhek0wQklrTkZiaw?oc=5</link>
-      <guid isPermaLink="false">ccb6bdbcf96fa4be</guid>
-      <pubDate>Fri, 11 Dec 2026 20:50:00 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Matthew Golden News: Avoids injury tag Sunday &amp;nbsp;&amp;nbsp; RotoWire</description>
-    </item>
-    <item>
-      <title>Packers&apos; Matthew Golden: Practicing again Thursday - CBS Sports [Matthew Golden]</title>
-      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxQQ1A4YzdmS19xeXR5U25VbUd4VjAxZTJJblVkejdsajVzOXZERUJVQTh1R3BVVkRhMnE2T3hBdGZWN1p2T2FPM1Z2QktnV2VIMVFKcDlRcXU4U0dvOGZIZXZHbEUwRk9TdmM2dHY2QU1TWmhGaTFHb0hvUzY4MzVmTUJfMmZISDc4WUtpZ3hzUkZHaGZNMUFQck0yOE05UQ?oc=5</link>
-      <guid isPermaLink="false">c50b0f3a860bb7a7</guid>
-      <pubDate>Thu, 10 Dec 2026 18:18:26 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Packers&apos; Matthew Golden: Practicing again Thursday &amp;nbsp;&amp;nbsp; CBS Sports</description>
-    </item>
-    <item>
-      <title>NFL Week 14 Start ‘Em, Sit ‘Em, NFL WRs: Ladd McConkey, KC Concepcion, and More - PrizePicks [Ladd McConkey]</title>
-      <link>https://news.google.com/rss/articles/CBMitwFBVV95cUxPd3lqeVE1Q0hOczZOMkQxdlZoUk1FcU1zZTJ3NTBWcm1VTTVickRIUnVVYWZWVW5JOE1RUkItdmlSS2lqeTF0dWtsS0M3U2lqM3RwZng5anJNQm45R1R2dzZxNnZXcXA4d2hSMlIwaHV5VGJSMTUwT0JTWWlUMWQ0M3ZqYWw2eHJaQUk5d0ZXVjdqWnZKeDctRVpldEdMa09CVW1ReU1kRjRsb1NCMTlQTWhkOE82cVE?oc=5</link>
-      <guid isPermaLink="false">b365068c3f189b93</guid>
-      <pubDate>Fri, 11 Dec 2026 16:01:12 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>NFL Week 14 Start ‘Em, Sit ‘Em, NFL WRs: Ladd McConkey, KC Concepcion, and More &amp;nbsp;&amp;nbsp; PrizePicks</description>
-    </item>
-    <item>
-      <title>Kaytron Allen or Makai Lemon: Who Should I Start in Week 14? Fantasy Football - RotoBaller [Makai Lemon]</title>
-      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxPdzMtWlluZmN4RjFJcDNpaWxZdWY1eWRzSWRENHBobzNBTzdRS2JlTmtGbjVteXRzU21iSU1RRm1SU1hud0o3Nl80U1g0a0FpajAyMWJ1LWh6U2RUVHNNZjB0MVBlc1ZkWHFEbGlpdkdOcVRGT1AtSVVHZm5yOGJldkZTTXZkSVBTZlR0a05BbDhlZWh1MW45Q1pBeUU3ZE9IZTJTNFpyczRSM2JYSjFFaUtn?oc=5</link>
-      <guid isPermaLink="false">4fdfb3645592d812</guid>
-      <pubDate>Fri, 11 Dec 2026 20:29:25 GMT</pubDate>
-      <source>Google News: McConkey, Lemon, Mims, Golden, Virgil</source>
-      <description>Kaytron Allen or Makai Lemon: Who Should I Start in Week 14? Fantasy Football &amp;nbsp;&amp;nbsp; RotoBaller</description>
-    </item>
-    <item>
-      <title>Falcons injury report: DL Gervon Dexter, TE Kyle Pitts among 5 players who are questionable vs. Browns - Atlanta Falcons [Kyle Pitts]</title>
-      <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxNUlljS0tHazNQZy1rd3Vheko0RkpvbzRlMGZEQ25DX2VURUF4dFlIWklXWTNMMV9vOGRueVhiQ0lheGhPN1p2SWFST0RtMkYzaTNGeTNPeTJrQzMzU0FwbEFYang1VXVLalRqaFE0azlza0xzNjJNOFVYX2tBWHAxcDJENjZIRDJXajZfcldQNGZoRUU?oc=5</link>
-      <guid isPermaLink="false">670e5d43f3e6f188</guid>
-      <pubDate>Fri, 11 Dec 2026 21:16:35 GMT</pubDate>
-      <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
-      <description>Falcons injury report: DL Gervon Dexter, TE Kyle Pitts among 5 players who are questionable vs. Browns &amp;nbsp;&amp;nbsp; Atlanta Falcons</description>
-    </item>
-    <item>
-      <title>Kyle Pitts Sr. Questionable for Week 14 - Fantasy Footballers Podcast [Kyle Pitts]</title>
-      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxPckdDMW1EUTlqbHpKdENRVHNYVmZITEl5VTZ4RXVBSmdIdDFGT2pOUklEVUl3WnZRc24zampTSjU0MEt4YnpCRHJTMUZLeVBET0VubTJlNFl3Qmt3VXd4QWJtdHNiWkdLOUloN2lhVWhQQXhUSWxqanRCbFhadUx1cW1QVF9tTVVRMjJqdVRQTQ?oc=5</link>
-      <guid isPermaLink="false">03cbba7e829a4164</guid>
-      <pubDate>Fri, 11 Dec 2026 23:24:09 GMT</pubDate>
-      <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
-      <description>Kyle Pitts Sr. Questionable for Week 14 &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
-    </item>
-    <item>
-      <title>Will Bears TE Colston Loveland Play vs. Dolphins? Final Injury Update Is In - Yahoo Sports [Colston Loveland]</title>
-      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZml4VmFTVzV0cEZZcFNaUGxRMXR5VFhNb2xxZ0NqQXdUZ0NKbnlvSXBzajJWVl9lWFBJNUhQYUNielV1TGtUTnNMellyUUhiRkNNN2JaWU5VYUpsekt5SDlfblFvNjlZX0dmbDlGRVJ4aDhhcHRtUkEyNFZSbnhmUVdiZTN1SDJjZ3M4?oc=5</link>
-      <guid isPermaLink="false">3821f987d4883b8f</guid>
-      <pubDate>Fri, 11 Dec 2026 22:38:45 GMT</pubDate>
-      <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
-      <description>Will Bears TE Colston Loveland Play vs. Dolphins? Final Injury Update Is In &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Patriots&apos; Eli Raridon: Held without a target in Week 14 - CBS Sports [Eli Raridon]</title>
-      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxPTHVnTWJsNEg0dDlhQXlINWJOTWpaeUtOU3dSQms4b1ZvbzM4bkZueGY2NEEtMFAwcWotTVZiLTdtZzYwbzUtUDJ1dEJXS2pXa3lTcHgzaG1oQ2NSSWVGcUhBQjNhbnNSRmpGU1VNbFJadFVEaUgyMU5hMC1rOHRERkRMYUhwYWdZdDNHeDVUaFFjbzRhcng4UFB2ZFo5SlBXeUJ0VA?oc=5</link>
-      <guid isPermaLink="false">461fbbdbb0c06061</guid>
-      <pubDate>Fri, 11 Dec 2026 22:13:40 GMT</pubDate>
-      <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
-      <description>Patriots&apos; Eli Raridon: Held without a target in Week 14 &amp;nbsp;&amp;nbsp; CBS Sports</description>
-    </item>
-    <item>
-      <title>Kyle Pitts Sr. Returns to practice Friday - Fantasy Footballers Podcast [Kyle Pitts]</title>
-      <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxQTHNDRzRyRlNwQVhFZXZualBVX2FzcWZndW0xSl9RR3FrbEMyT0F6RVUxSnZKeklfYnE4WUlFMDJ1OEkycW1Vekp0QmFUazNHczh3XzVLNUhQUEFQczdCMFY2ZGxQVmpMTG1vdXBVREplZGpFOExNcUZtWk1iRlVieVJjT21rbVlLcDlBRjlwQmcxUQ?oc=5</link>
-      <guid isPermaLink="false">1ee4fa86480c2f4e</guid>
-      <pubDate>Fri, 11 Dec 2026 22:30:00 GMT</pubDate>
-      <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
-      <description>Kyle Pitts Sr. Returns to practice Friday &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
-    </item>
-    <item>
-      <title>Kyle Pitts draws questionable tag for Week 14 - NBC Sports [Kyle Pitts]</title>
-      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxOWmZ1b0s2clN0dzBmemVJbDdoZnRlclh5Y0NOSDVUaXlNckx6Q3phM25XTW5ReHhYcFVTWTRPbUlBazQ5bWdOMl9QRFBPMlViVVJhdzVlX3ljdm4yNldfNkhhMW5zOGFBU1FWcVVGcUw5a00tTWZnZ2xZeUEzdlVSbkxmTDY4YVl4SlAwUmVHemhaZXZhdXM0ZjU0Vm1xOGFDYXpSOVg1MXNTTTZoQkZLbg?oc=5</link>
-      <guid isPermaLink="false">acea9d9a7e9e9731</guid>
-      <pubDate>Sat, 12 Dec 2026 01:26:58 GMT</pubDate>
-      <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
-      <description>Kyle Pitts draws questionable tag for Week 14 &amp;nbsp;&amp;nbsp; NBC Sports</description>
-    </item>
-    <item>
-      <title>Colston Loveland to miss another game - Yahoo Sports [Colston Loveland]</title>
-      <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxQWUljczlETkdiN09hcm41UGdtMkhWVXpLZS1SUEprQjVCdFFqVHVUQmdVM2w3Z25qbHZfYXNWbUhfUklZUUNrUUg1bDg0cFdwYmYyNDdSajZ2R291cVJoeTFYU1FDZUg3elR5dDc2RnM1TWphaGdkUWNpSHJWb0NCRzk0VEwzRFdVQ1B5SkdUNGI?oc=5</link>
-      <guid isPermaLink="false">5cb47ce2e1cb5110</guid>
-      <pubDate>Fri, 11 Dec 2026 19:26:46 GMT</pubDate>
-      <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
-      <description>Colston Loveland to miss another game &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Bears&apos; Colston Loveland: Out for Week 14 - CBS Sports [Colston Loveland]</title>
-      <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxQTk9DOE5SR0xfNzJnTEJjeURKaE0zc2xyejdZMEkxNy1mTlF6akNWSVZUTDlGcXV1eHM5RUFOMVlWWEdaSHVVNEZCdHlDWU5hbDZLVEljRmR0d0VKQnRuLVMzV1I2dUhVYXNQMWRYVVJ0VkxySTh6el9uTXhrcHY0SW5mQkFaWmJqeFI4QUJLbEM?oc=5</link>
-      <guid isPermaLink="false">aa9b9fa1dc0678b0</guid>
-      <pubDate>Fri, 11 Dec 2026 20:08:57 GMT</pubDate>
-      <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
-      <description>Bears&apos; Colston Loveland: Out for Week 14 &amp;nbsp;&amp;nbsp; CBS Sports</description>
-    </item>
-    <item>
-      <title>Colston Loveland Out for Week 14 - Fantasy Footballers Podcast [Colston Loveland]</title>
-      <link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb0dCM2dzb0x3YlQ0RUhRYmlnS014YkZDZVRJUnZKVHVpU2V0V3AwZ1hmdmJOb0FVNk1NLXBfa1VUQnhQeHVuMUwxSDB6TFd2NF9UYm5JenhzbXRMcFkyaFJRVlNzdEo4MnpZYUR2VWp0eklseUhuN3hZQ251MnlrYkZ3UDhiQnRwTjMw?oc=5</link>
-      <guid isPermaLink="false">d0c4925235365dd1</guid>
-      <pubDate>Fri, 11 Dec 2026 20:20:47 GMT</pubDate>
-      <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
-      <description>Colston Loveland Out for Week 14 &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
-    </item>
-    <item>
-      <title>Bears’ Colston Loveland ruled out yet again ahead of Dolphins clash with ankle injury - Yahoo Sports [Colston Loveland]</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3NkRVgzaU94WkpGeU1aMzh3a2xETDFlTldobUs1SlUxcWxWakhUSmZHdUx5bnBZVjRDemNYSFVoUGttSnh0dkp4NzJIQV9IRHpTTGtjU25rdUg5a0pxU2dBNE5RYktZeXlsZ3RmS2M5Q3Y4eF9hRzBrTFBPaWxJSWlBNVRuc1RrZ05FWlVR?oc=5</link>
-      <guid isPermaLink="false">8f1f817f69358e46</guid>
-      <pubDate>Fri, 11 Dec 2026 20:46:12 GMT</pubDate>
-      <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
-      <description>Bears’ Colston Loveland ruled out yet again ahead of Dolphins clash with ankle injury &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Is Kyle Pitts Playing vs. Browns? Falcons Tight End Questionable as LaCale London Is Ruled Out - Yahoo Sports [Kyle Pitts]</title>
-      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaWRNS21QRGNXWVVCdEFmak8tbVBmOUZBUUtHTmtQSDNNSG9ZT0UzWHZJWWZYMFRNOEFlNDZFRFpVQllmUGdPN2Q5UGh4M0VRd1hHXzRZYjQzSzRZVG45dGNEb0JkZk9NVThQbW02UjFSMFBSeXVKUE4wUDFWTFNvOHVYQ21mZ0Fw?oc=5</link>
-      <guid isPermaLink="false">0d357edd8094e083</guid>
-      <pubDate>Fri, 11 Dec 2026 21:36:52 GMT</pubDate>
-      <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
-      <description>Is Kyle Pitts Playing vs. Browns? Falcons Tight End Questionable as LaCale London Is Ruled Out &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
-    </item>
-    <item>
-      <title>Eli Raridon Held without a target in Week 14 - Fantasy Footballers Podcast [Eli Raridon]</title>
-      <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxNR3htNkRhVXpvMzk5ZW5McFQ1TWx5Rl96eEhXbmZqNkVqNll1a2t6bGVTaTVQU3BzQ285bEpvbDB1dVFnSUN5d3FGZmpBbE9VZlItZGZ4Nnljem1KTktEU1dpbE9JZTQtNDJWNl93YjgxSDRqcU45QWY3R2p0UFlzeWdrdWxQeW9BeG9HbUtoUDJjMFlsS084dmJRRQ?oc=5</link>
-      <guid isPermaLink="false">156b6b41792c3b30</guid>
-      <pubDate>Fri, 11 Dec 2026 22:41:15 GMT</pubDate>
-      <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
-      <description>Eli Raridon Held without a target in Week 14 &amp;nbsp;&amp;nbsp; Fantasy Footballers Podcast</description>
-    </item>
-    <item>
-      <title>Kyle Pitts, Gervon Dexter Sr. Back at Falcons Practice After Missing Thursday - Yahoo Sports [Kyle Pitts]</title>
-      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxOb1ZvLWkxcldoVVhOdEhyTFp0V044VjRObkdxb1RVdWxITzJTWFVqUjBNSG15emx3ajgyeXFJWS1FTVFYUTgxRmp2TmtjalVFZlFvcDJGMGpqU0ZhOWsycUdNZ1hNemJBSGVCWFJXemV0Q3JKNUJ1OWt5dno2Yy1scHBMeDRYckk?oc=5</link>
-      <guid isPermaLink="false">de56c2fc1ec496dd</guid>
-      <pubDate>Fri, 11 Dec 2026 19:37:56 GMT</pubDate>
-      <source>Google News: Loveland, Raridon, Sadiq, Pitts</source>
-      <description>Kyle Pitts, Gervon Dexter Sr. Back at Falcons Practice After Missing Thursday &amp;nbsp;&amp;nbsp; Yahoo Sports</description>
     </item>
   </channel>
 </rss>
