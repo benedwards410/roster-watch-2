@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-19T08:41:29.411Z",
+  "builtAt": "2026-12-19T14:44:11.757Z",
   "sources": [
     {
       "id": "reddit-ff-new",
@@ -11,65 +11,56 @@
       "kept": 0
     },
     {
-      "id": "gnews-players-1",
-      "label": "Google News: Nix, Love, Penix, Jeanty, Robinson",
-      "mode": "roster",
-      "ok": true,
-      "ms": 592,
-      "raw": 100,
-      "kept": 4
-    },
-    {
-      "id": "gnews-players-2",
-      "label": "Google News: Brown, Pacheco, Brooks, Johnson, Henderson",
-      "mode": "roster",
-      "ok": true,
-      "ms": 499,
-      "raw": 100,
-      "kept": 3
-    },
-    {
       "id": "gnews-players-3",
       "label": "Google News: Spears, Brown, Williams, Egbuka, Boutte",
       "mode": "roster",
       "ok": true,
-      "ms": 601,
+      "ms": 683,
+      "raw": 100,
+      "kept": 4
+    },
+    {
+      "id": "gnews-players-1",
+      "label": "Google News: Nix, Love, Penix, Jeanty, Robinson",
+      "mode": "roster",
+      "ok": true,
+      "ms": 738,
       "raw": 100,
       "kept": 3
-    },
-    {
-      "id": "gnews-team-det",
-      "label": "Google News: Detroit Lions",
-      "mode": "team",
-      "ok": true,
-      "ms": 654,
-      "raw": 100,
-      "kept": 2
-    },
-    {
-      "id": "gnews-team-phi",
-      "label": "Google News: Philadelphia Eagles",
-      "mode": "team",
-      "ok": true,
-      "ms": 735,
-      "raw": 106,
-      "kept": 2
     },
     {
       "id": "gnews-players-5",
       "label": "Google News: Raridon, Sadiq, Pitts",
       "mode": "roster",
       "ok": true,
-      "ms": 568,
+      "ms": 694,
+      "raw": 100,
+      "kept": 2
+    },
+    {
+      "id": "gnews-team-lac",
+      "label": "Google News: Los Angeles Chargers",
+      "mode": "team",
+      "ok": true,
+      "ms": 685,
+      "raw": 92,
+      "kept": 2
+    },
+    {
+      "id": "gnews-players-2",
+      "label": "Google News: Brown, Pacheco, Brooks, Johnson, Henderson",
+      "mode": "roster",
+      "ok": true,
+      "ms": 702,
       "raw": 100,
       "kept": 1
     },
     {
-      "id": "gnews-team-ari",
-      "label": "Google News: Arizona Cardinals",
-      "mode": "team",
+      "id": "gnews-players-4",
+      "label": "Google News: McConkey, Lemon, Golden, Virgil, Loveland",
+      "mode": "roster",
       "ok": true,
-      "ms": 725,
+      "ms": 648,
       "raw": 100,
       "kept": 1
     },
@@ -78,8 +69,17 @@
       "label": "Google News: Chicago Bears",
       "mode": "team",
       "ok": true,
-      "ms": 691,
-      "raw": 106,
+      "ms": 743,
+      "raw": 108,
+      "kept": 1
+    },
+    {
+      "id": "gnews-team-cin",
+      "label": "Google News: Cincinnati Bengals",
+      "mode": "team",
+      "ok": true,
+      "ms": 714,
+      "raw": 102,
       "kept": 1
     },
     {
@@ -87,7 +87,7 @@
       "label": "Google News: Denver Broncos",
       "mode": "team",
       "ok": true,
-      "ms": 599,
+      "ms": 627,
       "raw": 102,
       "kept": 1
     },
@@ -96,8 +96,8 @@
       "label": "Google News: Green Bay Packers",
       "mode": "team",
       "ok": true,
-      "ms": 703,
-      "raw": 100,
+      "ms": 670,
+      "raw": 102,
       "kept": 1
     },
     {
@@ -105,17 +105,17 @@
       "label": "Google News: Houston Texans",
       "mode": "team",
       "ok": true,
-      "ms": 646,
+      "ms": 772,
       "raw": 100,
       "kept": 1
     },
     {
-      "id": "gnews-team-tb",
-      "label": "Google News: Tampa Bay Buccaneers",
+      "id": "gnews-team-was",
+      "label": "Google News: Washington Commanders",
       "mode": "team",
       "ok": true,
-      "ms": 667,
-      "raw": 102,
+      "ms": 742,
+      "raw": 100,
       "kept": 1
     },
     {
@@ -123,7 +123,7 @@
       "label": "ESPN NFL",
       "mode": "roster",
       "ok": true,
-      "ms": 106,
+      "ms": 116,
       "raw": 0,
       "kept": 0
     },
@@ -132,7 +132,7 @@
       "label": "ProFootballTalk",
       "mode": "roster",
       "ok": true,
-      "ms": 239,
+      "ms": 409,
       "raw": 30,
       "kept": 0
     },
@@ -141,7 +141,7 @@
       "label": "CBS Sports NFL",
       "mode": "roster",
       "ok": true,
-      "ms": 158,
+      "ms": 154,
       "raw": 36,
       "kept": 0
     },
@@ -150,17 +150,17 @@
       "label": "Yahoo Sports NFL",
       "mode": "roster",
       "ok": true,
-      "ms": 1104,
+      "ms": 790,
       "raw": 50,
       "kept": 0
     },
     {
-      "id": "gnews-players-4",
-      "label": "Google News: McConkey, Lemon, Golden, Virgil, Loveland",
-      "mode": "roster",
+      "id": "gnews-team-ari",
+      "label": "Google News: Arizona Cardinals",
+      "mode": "team",
       "ok": true,
-      "ms": 538,
-      "raw": 100,
+      "ms": 730,
+      "raw": 102,
       "kept": 0
     },
     {
@@ -168,8 +168,8 @@
       "label": "Google News: Atlanta Falcons",
       "mode": "team",
       "ok": true,
-      "ms": 648,
-      "raw": 106,
+      "ms": 686,
+      "raw": 102,
       "kept": 0
     },
     {
@@ -177,26 +177,17 @@
       "label": "Google News: Carolina Panthers",
       "mode": "team",
       "ok": true,
-      "ms": 611,
-      "raw": 104,
+      "ms": 740,
+      "raw": 100,
       "kept": 0
     },
     {
-      "id": "gnews-team-cin",
-      "label": "Google News: Cincinnati Bengals",
+      "id": "gnews-team-det",
+      "label": "Google News: Detroit Lions",
       "mode": "team",
       "ok": true,
-      "ms": 514,
-      "raw": 102,
-      "kept": 0
-    },
-    {
-      "id": "gnews-team-lac",
-      "label": "Google News: Los Angeles Chargers",
-      "mode": "team",
-      "ok": true,
-      "ms": 633,
-      "raw": 92,
+      "ms": 653,
+      "raw": 100,
       "kept": 0
     },
     {
@@ -204,8 +195,8 @@
       "label": "Google News: Las Vegas Raiders",
       "mode": "team",
       "ok": true,
-      "ms": 656,
-      "raw": 102,
+      "ms": 706,
+      "raw": 100,
       "kept": 0
     },
     {
@@ -213,8 +204,8 @@
       "label": "Google News: New England Patriots",
       "mode": "team",
       "ok": true,
-      "ms": 709,
-      "raw": 102,
+      "ms": 698,
+      "raw": 100,
       "kept": 0
     },
     {
@@ -222,8 +213,26 @@
       "label": "Google News: New York Jets",
       "mode": "team",
       "ok": true,
-      "ms": 729,
-      "raw": 106,
+      "ms": 657,
+      "raw": 104,
+      "kept": 0
+    },
+    {
+      "id": "gnews-team-phi",
+      "label": "Google News: Philadelphia Eagles",
+      "mode": "team",
+      "ok": true,
+      "ms": 714,
+      "raw": 104,
+      "kept": 0
+    },
+    {
+      "id": "gnews-team-tb",
+      "label": "Google News: Tampa Bay Buccaneers",
+      "mode": "team",
+      "ok": true,
+      "ms": 701,
+      "raw": 92,
       "kept": 0
     },
     {
@@ -231,17 +240,8 @@
       "label": "Google News: Tennessee Titans",
       "mode": "team",
       "ok": true,
-      "ms": 660,
-      "raw": 102,
-      "kept": 0
-    },
-    {
-      "id": "gnews-team-was",
-      "label": "Google News: Washington Commanders",
-      "mode": "team",
-      "ok": true,
-      "ms": 671,
-      "raw": 105,
+      "ms": 584,
+      "raw": 100,
       "kept": 0
     }
   ],
@@ -249,9 +249,9 @@
     "sources": 27,
     "ok": 26,
     "failed": 1,
-    "newThisRun": 21,
+    "newThisRun": 19,
     "inAllFeed": 1200,
-    "inUrgentFeed": 198
+    "inUrgentFeed": 200
   },
   "roster": [
     {
@@ -259,14 +259,14 @@
       "pos": "QB",
       "team": "DEN",
       "verified": true,
-      "recent": 147
+      "recent": 148
     },
     {
       "name": "Jordan Love",
       "pos": "QB",
       "team": "GB",
       "verified": true,
-      "recent": 81
+      "recent": 72
     },
     {
       "name": "Michael Penix",
@@ -322,28 +322,28 @@
       "pos": "RB",
       "team": "NE",
       "verified": true,
-      "recent": 86
+      "recent": 87
     },
     {
       "name": "Tyjae Spears",
       "pos": "RB",
       "team": "TEN",
       "verified": true,
-      "recent": 2
+      "recent": 3
     },
     {
       "name": "A.J. Brown",
       "pos": "WR",
       "team": "NE",
       "verified": true,
-      "recent": 115
+      "recent": 116
     },
     {
       "name": "Antonio Williams",
       "pos": "WR",
       "team": "WAS",
       "verified": true,
-      "recent": 73
+      "recent": 75
     },
     {
       "name": "Emeka Egbuka",
@@ -357,7 +357,7 @@
       "pos": "WR",
       "team": "HOU",
       "verified": true,
-      "recent": 12
+      "recent": 13
     },
     {
       "name": "Ladd McConkey",
@@ -371,14 +371,14 @@
       "pos": "WR",
       "team": "PHI",
       "verified": true,
-      "recent": 10
+      "recent": 9
     },
     {
       "name": "Matthew Golden",
       "pos": "WR",
       "team": "GB",
       "verified": true,
-      "recent": 29
+      "recent": 24
     },
     {
       "name": "Reggie Virgil",
@@ -413,7 +413,7 @@
       "pos": "TE",
       "team": "ATL",
       "verified": true,
-      "recent": 32
+      "recent": 34
     }
   ]
 }
